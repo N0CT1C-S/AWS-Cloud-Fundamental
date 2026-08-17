@@ -1,0 +1,141 @@
+layanan yang disebut Amazon Elastic Compute Cloud, atau Amazon EC2.
+1.Highly flexible
+2.Cost-effective
+3.Quick
+
+Amazon EC2 lebih fleksibel, hemat biaya, dan lebih cepat daripada mengelola server on-premise. Menawarkan kapasitas komputasi sesuai permintaan yang dapat diluncurkan, ditingkatkan skalanya, dan dihentikan dengan cepat, dengan biaya yang hanya didasarkan pada penggunaan aktif.
+Fleksibilitas Amazon EC2 memungkinkan pengembangan dan deployment aplikasi yang lebih cepat. Anda dapat meluncurkan server virtual sebanyak atau sesedikit yang dibutuhkan dan mengonfigurasi keamanan, jaringan, serta penyimpanan. Anda juga dapat menambah atau mengurangi sumber daya berdasarkan penggunaan, seperti menangani lalu lintas tinggi atau tugas komputasi berat.
+
+Remote Desktop Protocol (RDP)
+
+ Tipe instans EC2
+
+ 1.Tujuan umum 
+ Instans tujuan umum menyediakan campuran sumber daya komputasi, memori, dan jaringan yang seimbang. Mereka ideal untuk berbagai beban kerja, seperti layanan web, repositori kode, dan saat kinerja beban kerja tidak pasti.
+
+ 2.Komputasi yang dioptimalkan
+ Instans komputasi yang dioptimalkan ideal untuk tugas-tugas komputasi intensif, seperti server game, komputasi kinerja tinggi (HPC), machine learning, dan pemodelan ilmiah.
+
+ 3.Memori yang dioptimalkan
+ Instans memori yang dioptimalkan digunakan untuk tugas-tugas yang membutuhkan banyak memori seperti memproses set data besar, analitik data, dan basis data. Mereka memberikan kinerja cepat untuk beban kerja yang berat memori.
+
+ 4.Komputasi terakselerasi
+ Instans komputasi terakselerasi menggunakan akselerator perangkat keras, seperti unit pemrosesan grafis (GPU), untuk menangani tugas secara efisien, seperti kalkulasi floating-point, pemrosesan grafis, dan machine learning.
+
+ 5.Penyimpanan yang dioptimalkan
+ Instans penyimpanan yang dioptimalkan dirancang untuk beban kerja yang memerlukan kinerja tinggi untuk data yang disimpan secara lokal, seperti basis data besar, pergudangan data, dan aplikasi intensif I/O.
+
+ Berinteraksi dengan layanan AWS
+
+1.Konsol Manajemen AWS
+Konsol Manajemen AWS adalah antarmuka web untuk mengelola layanan AWS, menawarkan akses cepat ke layanan, fungsi pencarian, dan alur kerja yang disederhanakan. Dengan aplikasi seluler, Anda memantau sumber daya, melihat alarm, dan memeriksa penagihan, mendukung beberapa identitas yang masuk sekaligus.
+Cocok untuk: Pengguna yang lebih menyukai antarmuka visual yang mudah digunakan untuk mengelola dan mengonfigurasi layanan AWS
+   
+2.AWS CLI
+Dengan AWS CLI, Anda mengelola beberapa layanan AWS langsung dari baris perintah di Windows, macOS, dan Linux. Anda dapat mengotomatiskan tugas melalui skrip, seperti meluncurkan instans EC2.
+Cocok untuk: Pengguna dan pengembang tingkat lanjut yang perlu mengotomatiskan tugas, membuat skrip tindakan, dan mengelola sumber daya AWS secara efisien dari baris perintah
+
+3.AWS SDK
+AWS SDK menyederhanakan pengintegrasian layanan AWS ke dalam aplikasi Anda dengan menyediakan API untuk berbagai bahasa pemrograman. AWS menawarkan dokumentasi dan kode sampel untuk bahasa seperti C++, Java, dan .NET untuk membantu Anda memulai.
+Cocok untuk: Pengembang yang ingin mengintegrasikan layanan AWS ke dalam aplikasi mereka menggunakan API khusus bahasa
+
+
+
+Meluncurkan Instans Amazon EC2
+
+Tiga cara menggunakan AMI
+
+AMI dapat digunakan dalam tiga cara. Pertama, Anda dapat membuatnya sendiri dengan membangun AMI khusus dengan konfigurasi dan perangkat lunak spesifik yang disesuaikan dengan kebutuhan Anda. Kedua, Anda dapat menggunakan AWS AMI yang telah dikonfigurasikan sebelumnya, yang disiapkan untuk sistem operasi dan perangkat lunak umum. Terakhir, Anda dapat membeli AMI dari AWS Marketplace, tempat vendor pihak ketiga menawarkan perangkat lunak khusus yang dirancang untuk kasus penggunaan tertentu.
+
+
+Penskalaan Amazon EC2
+Skalabilitas adalah tentang potensi sistem untuk tumbuh seiring waktu, sedangkan elastisitas adalah tentang penyesuaian sumber daya yang dinamis dan sesuai permintaan.
+
+Skalabilitas
+Skalabilitas mengacu pada kemampuan sistem untuk menangani beban yang meningkat dengan menambahkan sumber daya. Anda dapat meningkatkan skala dengan menambahkan lebih banyak daya ke mesin yang ada, atau Anda dapat meningkatkan skala dengan menambahkan lebih banyak mesin. Skalabilitas berfokus pada perencanaan kapasitas jangka panjang untuk memastikan bahwa sistem dapat tumbuh dan mengakomodasi lebih banyak pengguna atau beban kerja sesuai kebutuhan.
+
+Elastisitas
+Elastisitas adalah kemampuan untuk secara otomatis menambah atau mengurangi sumber daya sebagai respons terhadap permintaan waktu nyata. Sistem kemudian dapat dengan cepat menyesuaikan sumber dayanya, meningkatkan skala ketika permintaan tinggi, dan meningkatkan skala ketika permintaan menurun. Elastisitas memberikan efisiensi biaya dan penggunaan sumber daya yang optimal pada saat tertentu.
+
+
+Amazon EC2 Auto Scaling
+Amazon EC2 Auto Scaling secara otomatis menyesuaikan jumlah instans EC2 berdasarkan perubahan permintaan aplikasi, memberikan ketersediaan yang lebih baik. Ini menawarkan dua pendekatan. Penskalaan dinamis menyesuaikan secara real time terhadap fluktuasi permintaan. Penskalaan prediktif menjadwalkan terlebih dahulu jumlah instans yang tepat berdasarkan permintaan yang diantisipasi.
+
+Contoh: Amazon EC2 Auto Scaling
+Dengan EC2 Auto Scaling, Anda mempertahankan jumlah kapasitas komputasi yang diinginkan untuk aplikasi Anda dengan menyesuaikan jumlah instans EC2 secara dinamis berdasarkan permintaan. Anda dapat membuat grup Auto Scaling, yang merupakan kumpulan instans EC2 yang dapat ditingkatkan atau diperkecil skalanya untuk memenuhi kebutuhan aplikasi Anda. 
+
+Grup Auto Scaling dikonfigurasi dengan tiga pengaturan kunci berikut.
+
+1.Kapasitas minimum
+Kapasitas minimum menentukan jumlah minimum instans EC2 yang diperlukan untuk menjaga aplikasi tetap berjalan. Ini memastikan bahwa sistem tidak pernah menskalakan di bawah ambang batas ini. Ini adalah jumlah instans EC2 yang diluncurkan segera setelah Anda membuat grup Auto Scaling. 
+
+2.Kapasitas yang diinginkan
+Kapasitas yang diinginkan adalah jumlah instans ideal yang dibutuhkan untuk menangani beban kerja saat ini, yang ingin dipertahankan oleh Auto Scaling. Jika Anda tidak menentukan jumlah instans EC2 yang diinginkan dalam grup Auto Scaling, kapasitas yang diinginkan akan ditetapkan secara default ke kapasitas minimum Anda.
+
+3.Kapasitas maksimum 
+Kapasitas maksimum menetapkan batas atas jumlah instans yang dapat diluncurkan, mencegah penskalaan berlebih dan mengendalikan biaya. Misalnya, Anda dapat mengonfigurasi grup Auto Scaling untuk ditingkatkan skalanya sebagai respons terhadap peningkatan permintaan.
+
+Mengarahkan lalu lintas dengan Elastic Load Balancing
+
+Elastic Load Balancing
+Elastic Load Balancing (ELB) secara otomatis mendistribusikan lalu lintas aplikasi yang masuk ke beberapa sumber daya, seperti instans EC2, untuk mengoptimalkan kinerja dan keandalan. Penyeimbang beban berfungsi sebagai titik kontak tunggal untuk semua lalu lintas web yang masuk ke grup Auto Scaling. Karena jumlah instans EC2 berfluktuasi sebagai respons terhadap permintaan lalu lintas, permintaan yang masuk pertama-tama diarahkan ke penyeimbang beban. Dari sana, lalu lintas didistribusikan secara merata ke seluruh instans yang tersedia.
+
+Meskipun ELB dan Amazon EC2 Auto Scaling adalah layanan yang berbeda, keduanya bekerja bersama-sama untuk meningkatkan kinerja aplikasi dan memastikan ketersediaan tinggi. Bersama-sama, keduanya memungkinkan aplikasi yang berjalan pada Amazon EC2 untuk diskalakan secara efektif sambil mempertahankan kinerja yang konsisten.
+
+
+ Manfaat ELB
+ 1.Distribusi lalu lintas yang efisien:
+ ELB evhanya mendistribusikan lalu lintas di seluruh instans EC2, mencegah kelebihan beban pada setiap instans tunggal dan mengoptimalkan pemanfaatan sumber daya.
+
+ 2.Penskalaan otomatis:
+ ELB scales dengan lalu lintas dan secara otomatis menyesuaikan dengan perubahan permintaan untuk operasi yang lancar saat instans backend ditambahkan atau dihapus.
+
+ 3.Manajemen yang disederhanakan:
+ ELB decomeningkatkan tingkatan front-end dan backend dan mengurangi sinkronisasi manual. Ini juga menangani pemeliharaan, pembaruan, dan failover untuk memudahkan overhead operasional.
+
+ Metode perutean
+
+1. Round Robin
+Mendistribusikan lalu lintas secara merata di semua server yang tersedia secara siklik.
+
+2.Koneksi Paling Sedikit
+Merutekan lalu lintas ke server dengan koneksi aktif paling sedikit, mempertahankan beban yang seimbang.
+
+3.IP Hash
+Menggunakan alamat IP klien untuk merutekan lalu lintas secara konsisten ke server yang sama.
+
+4.Waktu Respons Terkecil
+Mengarahkan lalu lintas ke server dengan waktu respons tercepat, meminimalkan latensi.
+
+Contoh: Elastic Load Balancing
+1.Periode permintaan rendah: Pada awal hari, hanya beberapa pasien yang mengakses sistem untuk membuat janji temu atau melihat catatan medis. Server web yang ada cukup untuk menangani lalu lintas rendah. Hal ini sesuai dengan permintaan, tanpa memerlukan sumber daya tambahan pada saat ini.
+2.Periode permintaan tinggi: Seiring berjalannya hari, terutama selama jam sibuk, seperti pagi-pagi sekali atau sebelum akhir pekan, semakin banyak pasien yang mengakses portal untuk membuat janji temu, melihat hasil tes, atau menghubungi tenaga medis profesional. Untuk menangani lonjakan permintaan ini, sistem pelayanan kesehatan secara otomatis meningkatkan jumlah server untuk membantu memastikan bahwa sistem tetap responsif dan tersedia untuk semua pengguna.
+3.Penyeimbang beban mengarahkan lalu lintas masuk ke server web yang berbeda berdasarkan beban mereka saat ini. Misalnya, jika satu server mulai menerima terlalu banyak permintaan, penyeimbang beban akan mengarahkan permintaan baru ke server yang tidak terlalu sibuk. Ini memastikan bahwa tidak ada server tunggal yang kewalahan. Lalu lintas didistribusikan secara merata di seluruh instans EC2 yang tersedia.
+
+
+Layanan decoupling
+1.Aplikasi monolitik
+
+Aplikasi terdiri dari beberapa komponen yang bekerja sama untuk mengirimkan data, memenuhi permintaan, dan menjaga aplikasi berjalan lancar. Dalam pendekatan tradisional terhadap arsitektur aplikasi, komponen-komponen—seperti logika basis data, server aplikasi web, antarmuka pengguna, dan logika bisnis—saling terkait erat. Artinya, jika satu komponen gagal, hal itu dapat menyebabkan kegagalan komponen lain, dan berpotensi melumpuhkan seluruh aplikasi.
+
+2.Arsitektur layanan mikro
+Untuk meningkatkan ketersediaan dan ketahanan aplikasi, Anda dapat mengadopsi arsitektur layanan mikro. Dalam pendekatan ini, komponen-komponen aplikasi terhubung secara longgar, artinya jika satu komponen gagal, komponen lainnya tetap berfungsi normal. Komunikasi antara komponen tetap utuh, dan kegagalan satu komponen tidak memengaruhi keseluruhan sistem. Desain ini mempromosikan fleksibilitas dan keandalan yang lebih besar dalam aplikasi.
+
+Mendukung komunikasi cloud yang dapat diskalakan dan andal
+Amazon EventBridge, Amazon SNS, dan Amazon SQS adalah layanan AWS yang membantu berbagai bagian aplikasi berkomunikasi secara efektif di cloud. Layanan ini mendukung pembangunan sistem berbasis peristiwa dan berbasis pesan. Bersama-sama, mereka membantu menciptakan aplikasi yang dapat diskalakan dan andal yang dapat menangani lalu lintas tinggi dan dapat meningkatkan komunikasi antarkomponen.
+
+    EventBridge
+
+EventBridge adalah layanan nirserver yang membantu menghubungkan berbagai bagian aplikasi menggunakan peristiwa, membantu membangun sistem yang dapat diskalakan dan digerakkan oleh peristiwa. Dengan EventBridge, Anda merutekan peristiwa dari sumber seperti aplikasi khusus, layanan AWS, dan perangkat lunak pihak ketiga ke aplikasi lain. EventBridge menyederhanakan proses penerimaan, pemfilteran, transformasi, dan pengiriman acara, sehingga Anda dapat dengan cepat membangun aplikasi yang andal.
+Contoh: EventBridge
+Pelanggan menggunakan layanan pengiriman makanan daring untuk memesan makanan dari restoran lokal melalui aplikasi seluler. Ketika pelanggan melakukan pemesanan, beberapa langkah perlu dilakukan secara bersamaan. Untuk mempelajari selengkapnya tentang langkah-langkah ini, pilih masing-masing dari empat penanda bernomor.
+    Amazon SQS
+Amazon SQS adalah layanan antrean pesan yang memfasilitasi komunikasi yang andal antara komponen perangkat lunak. Ini dapat mengirim, menyimpan, dan menerima pesan dalam skala apa pun, memastikan pesan tidak hilang dan layanan lain tidak perlu tersedia untuk diproses. Di Amazon SQS, aplikasi menempatkan pesan ke dalam antrean, dan pengguna atau layanan mengambil pesan, memprosesnya, lalu menghapusnya dari antrean.
+Contoh: Amazon SQS
+Saat tim dukungan pelanggan bertambah besar dan volume masalah meningkat, alur kerja tradisional mungkin kesulitan untuk mengimbanginya. Mari kita pertimbangkan bagaimana tim dukungan pelanggan dapat mengatasi tantangan ini.
+
+    Amazon SNS
+Amazon SNS adalah layanan terbitkan-berlangganan yang digunakan penerbit untuk mengirim pesan ke pelanggan melalui topik SNS. Di Amazon SNS, pelanggan dapat menyertakan server web, alamat email, fungsi Lambda, dan berbagai titik akhir lainnya. Anda akan belajar tentang Lambda secara lebih rinci nanti.
+Contoh: Amazon SNS
+Sebuah perusahaan yang menjual berbagai macam produk saat ini mengirimkan satu email ke semua pelanggan dengan pembaruan tentang berbagai topik, seperti produk baru, penawaran khusus, dan acara mendatang. Meskipun metode ini awalnya berhasil, pelanggan hanya ingin menerima pembaruan yang mereka minati. Pembaruan email saat ini menyebabkan ketidakpuasan pelanggan dan keterlibatan yang lebih renda
+

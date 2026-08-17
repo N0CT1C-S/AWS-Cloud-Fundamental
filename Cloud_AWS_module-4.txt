@@ -1,0 +1,80 @@
+Memilih Regional AWS
+
+Pertimbangan utama saat memilih Region
+
+1.Kepatuhan
+Kepatuhan merupakan pertimbangan penting saat memilih Region untuk men-deploy sumber daya bisnis. Lokasi geografis yang berbeda memiliki persyaratan peraturan dan undang-undang perlindungan data yang berbeda-beda yang harus dipatuhi oleh organisasi. Misalnya, Peraturan Perlindungan Data Umum (GDPR) dirancang untuk melindungi data pribadi dan privasi individu di Uni Eropa (UE). Perusahaan ritel daring yang beroperasi di UE diharuskan memenuhi kepatuhan GDPR untuk melindungi data pelanggan. Kepatuhan GDPR mencakup memperoleh persetujuan yang tepat untuk pengumpulan data dan menyediakan mekanisme untuk akses dan penghapusan data.
+Numbered divider
+
+2.Kedekatan 
+Saat memilih Region, Anda juga ingin mempertimbangkan cara mencapai latensi rendah bagi pengguna Anda. Region yang lebih dekat dengan basis pengguna Anda meminimalkan waktu perjalanan data, yang mengurangi latensi dan meningkatkan responsivitas aplikasi. Memilih Region atau serangkaian Region yang lebih jauh dari pelanggan dapat menimbulkan penundaan, yang mungkin memengaruhi kepuasan pengguna dan efisiensi sistem secara keseluruhan.
+
+3.penyimpanan
+Anda juga ingin mempertimbangkan fitur dan layanan spesifik apa yang tersedia di setiap Region. AWS terus memperluas fitur dan layanan ke berbagai lokasi, tetapi tidak semua Region berisi semua penawaran AWS. Misalnya, Region AWS GovCloud dirancang khusus untuk memenuhi persyaratan kepatuhan dan keamanan lembaga pemerintah AS dan kontraktornya. Region ini menerapkan kontrol keamanan fisik, operasional, dan personel yang ketat. Kontrol ini hanya tersedia di Region tertentu untuk memenuhi persyaratan peraturan pemerintah tertentu.
+
+4.harga
+Saat memilih Region, harga juga merupakan faktor yang dapat memengaruhi keputusan Anda. Beberapa Region memiliki biaya operasional yang lebih rendah daripada wilayah lainnya. Biaya operasional ini dapat memengaruhi keseluruhan biaya untuk meng-host aplikasi dan layanan. Undang-undang dan peraturan perpajakan juga dapat role dalam biaya. Beberapa Region mungkin menawarkan insentif pajak atau memiliki tarif pajak yang lebih rendah, yang dapat memengaruhi harga pelanggan. Selain itu, undang-undang kedaulatan data di Region tertentu mungkin mengharuskan data disimpan secara lokal, yang memengaruhi kepatuhan dan biaya.
+
+Merancang arsitektur yang sangat tersedia
+
+1.Ketersediaan tinggi: Ketersediaan tinggi mengacu pada kemampuan suatu sistem untuk beroperasi terus-menerus tanpa kegagalan. Dalam konteks infrastruktur AWS, ini berarti aplikasi Anda dapat menangani kegagalan komponen individual tanpa waktu henti yang signifikan.
+2.Kelincahan: Kelincahan mengacu pada kemampuan untuk beradaptasi dengan cepat terhadap perubahan persyaratan atau kondisi pasar. Dengan infrastruktur AWS yang tersedia, Anda dapat memodifikasi dan men-deploy layanan dengan cepat.
+3.Elastisitas: Elastisitas mengacu pada kemampuan suatu sistem untuk menambah atau mengurangi sumber daya secara otomatis sebagai respons terhadap perubahan permintaan. Infrastruktur AWS disiapkan agar Anda dapat menambah dan mengurangi sumber daya sesuai permintaan.
+
+Lokasi edge
+
+Selain Regional AWS yang berisi Availability Zone, AWS memiliki jaringan edge global yang menyediakan akses konten yang lebih cepat kepada pengguna di luar Region standar. Lokasi edge ini ditempatkan secara strategis di area seperti Atlanta, Georgia, AS atau Shanghai, Cina untuk menyediakan akses latensi rendah ke layanan AWS dan pengiriman konten. Lokasi edge menawarkan beberapa layanan untuk berjalan lebih dekat ke pengguna akhir, termasuk layanan jaringan AWS seperti Amazon CloudFront. CloudFront adalah jaringan pengiriman konten (CDN) dan sistem caching yang akan Anda pelajari selengkapnya nanti dalam pelatihan ini.
+
+Elemen utama Infrastruktur Global AWS
+
+1.Region adalah area geografis di seluruh dunia yang terdiri dari beberapa pusat data. Pusat data ini menyediakan infrastruktur yang dapat diskalakan dan redundan untuk meng-host layanan cloud. Setiap Region terdiri dari beberapa lokasi terisolasi yang dikenal sebagai Availability Zone. Setiap Region memiliki tiga atau lebih Availability Zone.
+
+2.Availability Zone adalah lokasi berbeda dalam suatu Region, masing-masing dirancang sebagai zona independen dengan daya, jaringan, dan konektivitasnya sendiri. Availability Zone menjaga ketersediaan tinggi dan toleransi kesalahan untuk aplikasi. Setiap Availability Zone terdiri dari satu atau lebih pusat data.
+
+3.Lokasi edge adalah situs yang ditempatkan secara strategis di seluruh dunia yang menyimpan konten dalam cache untuk mengirimkan data, video, dan aplikasi dengan latensi lebih rendah dan kecepatan transfer lebih tinggi. Lokasi edge dianggap sebagai bagian penting dari jaringan pengiriman konten (CDN) AWS dan menggunakan layanan seperti CloudFront untuk mendistribusikan data secara efisien kepada pengguna akhir.
+
+Infrastruktur dan Otomatisasi
+
+CloudFormation
+
+CloudFormation adalah layanan yang membantu Anda membuat model dan menyiapkan sumber daya AWS Anda sehingga Anda dapat menyingkat waktu untuk mengelola sumber daya tersebut dan menggunakan lebih banyak waktu untuk fokus pada aplikasi Anda yang berjalan di AWS. Dengan CloudFormation, Anda dapat mendefinisikan infrastruktur Anda sebagai kode. Anda membuat templat yang menjelaskan semua sumber daya AWS yang Anda inginkan (seperti instans Amazon Elastic Compute Cloud (Amazon EC2)), dan CloudFormation akan mengurus penyediaan dan konfigurasi sumber daya tersebut untuk Anda.
+
+Berinteraksi dengan resource AWS
+
+Seperti yang telah Anda pelajari, ada sejumlah cara Anda dapat beroperasi di AWS Cloud. Untuk berinteraksi dengan sumber daya AWS, Anda harus menginvokasi API AWS. Untuk berinteraksi dengan API ini, Anda dapat menggunakan AWS SDK, AWS Command Line Interface (AWS CLI), Konsol Manajemen AWS, atau alat IaC seperti CloudFormation. Untuk meninjau fungsi dan kasus penggunaan untuk menggunakan pendekatan ini, pilih setiap penanda bernomor.
+
+1.Akses terprogram
+
+Akses terprogram mencakup opsi seperti AWS CLI dan AWS SDK. Opsi ini paling cocok untuk pengembang dan mereka yang familier dengan bahasa pengkodean.
+
+Dengan AWS CLI, Anda mengelola beberapa layanan AWS langsung dari baris perintah. Anda dapat mengotomatiskan tugas melalui skrip.
+
+AWS SDK dapat membantu mengintegrasikan layanan AWS ke dalam aplikasi Anda dengan menyediakan API untuk berbagai bahasa pemrograman. AWS menyediakan dokumentasi dan contoh kode untuk membantu Anda memulai menggunakan SDK.
+
+Kasus penggunaan untuk tindakan AWS CLI dan SDK meliputi:
+
+AWS CLI: Otomatiskan tugas rutin. Misalnya, Anda dapat menulis skrip untuk menyediakan backup rutin untuk layanan seperti Amazon Elastic Block Store (Amazon EBS).
+
+SDK: Menginvokasi API untuk satu bagian dari proses aplikasi. Misalnya, Anda dapat menggunakan SDK untuk menyimpan data pengguna di layanan penyimpanan AWS seperti Amazon Simple Storage Service (Amazon S3).
+
+2.Konsol Manajemen AWS
+
+Konsol Manajemen AWS adalah antarmuka web yang Anda gunakan untuk mengelola layanan AWS, menawarkan akses cepat ke layanan, fungsi pencarian, dan alur kerja yang disederhanakan. Konsol merupakan pilihan yang bagus bagi mereka yang baru mengenal cloud atau pengguna dengan pengalaman pengembangan minimal atau tidak sama sekali.
+
+Kasus penggunaan untuk menggunakan konsol termasuk yang berikut:
+
+Dasbor dan visualisasi penagihan dan pengoptimalan biaya
+
+Layanan berfokus pada representasi grafis, seperti Amazon QuickSight dan Amazon Neptune
+
+3.Infrastruktur sebagai Code
+
+Dengan alat IaC seperti CloudFormation, Anda dapat mengotomatiskan manajemen sumber daya di seluruh organisasi Anda dengan integrasi layanan AWS yang menawarkan pembuatan dan pengelolaan sumber daya yang efisien dan dapat diulang.
+
+Kasus penggunaan untuk CloudFormation meliputi berikut ini:
+
+Mengelola infrastruktur dengan DevOps seperti pipeline integrasi dan pengiriman berkelanjutan (CI/CD)
+
+Menskalakan sumber daya seperti instans Amazon EC2 ke aplikasi multi-Region dengan cara yang konsisten dan dapat diulang
+
+

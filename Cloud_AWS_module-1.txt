@@ -1,0 +1,45 @@
+Pengertian:
+komputasi cloud adalah pengiriman sumber daya IT sesuai permintaan melalui internet dengan harga bayar sesuai penggunaan.
+
+Jenis deployment cloud
+
+1.Cloud
+Dalam model deployment berbasis cloud, Anda memiliki fleksibilitas untuk memigrasikan sumber daya yang ada ke cloud, merancang dan membangun aplikasi baru dalam lingkungan cloud, atau menggunakan kombinasi keduanya.
+Misalnya, sebuah perusahaan dapat memigrasikan sumber daya data ke cloud, lalu mengembangkan aplikasi yang terdiri dari server virtual, basis data, dan komponen jaringan yang sepenuhnya di-host di cloud.
+2.On-premise
+Men-deploy sumber daya di tempat menggunakan alat virtualisasi dan manajemen sumber daya tidak memberikan banyak manfaat komputasi cloud. Namun, kadang-kadang dicari karena 
+kemampuannya untuk menyediakan sumber daya khusus dan latensi rendah. Dalam sebagian besar kasus, model deployment ini sama dengan infrastruktur TI legacy, namun menggunakan teknologi manajemen aplikasi dan virtualisasi untuk mencoba meningkatkan pemanfaatan sumber daya.
+3.Hibrida
+Dalam deployment hibrida, sumber daya berbasis cloud dan infrastruktur on-premise bekerja sama. Pendekatan ini ideal untuk situasi di mana aplikasi legacy harus tetap berada di lokasi karena     preferensi pemeliharaan atau persyaratan peraturan. 
+Misalnya, sebuah perusahaan mungkin memilih untuk mempertahankan aplikasi legacy tertentu yang diatur on-premise saat menggunakan layanan cloud untuk pemrosesan dan analitik data tingkat lanjut.
+Deployment multi-cloud juga dapat dianggap sebagai deployment hibrid.
+
+Manfaat AWS Cloud
+
+Tukarkan biaya tetap dengan biaya variabel
+Dengan menggunakan AWS Cloud, bisnis dapat beralih dari investasi tetap ke biaya variabel. Dengan biaya variabel, pengeluaran pelanggan lebih selaras dengan penggunaan aktual, sehingga menciptakan lebih banyak fleksibilitas finansial.
+
+Mendapatkan manfaat dari skala ekonomi yang besar
+Seperti membeli produk dalam jumlah besar dapat menghasilkan harga per unit yang lebih rendah, infrastruktur global AWS yang luas dapat menghasilkan biaya yang lebih rendah bagi pelanggan. Ini berarti bahwa AWS dapat digunakan oleh banyak organisasi, dari perusahaan rintisan kecil hingga perusahaan besar. Bisnis besar dan kecil dapat mengakses teknologi canggih yang sebelumnya hanya dapat diakses oleh korporasi besar.
+
+Berhenti menebak kapasitas
+Pelanggan dapat menaikkan atau menurunkan sumber daya AWS Cloud secara dinamis berdasarkan permintaan real-time. Artinya, bisnis dapat mencapai kinerja optimal tanpa menyediakan infrastruktur lebih banyak atau lebih sedikit dari yang mereka butuhkan.
+
+Meningkatkan kecepatan dan ketangkasan
+
+Dengan cloud, bisnis dapat dengan cepat men-deploy aplikasi dan layanan, mempercepat waktu untuk memasarkan dan memfasilitasi respons yang lebih cepat terhadap perubahan kebutuhan bisnis dan kondisi pasar.
+
+Berhenti mengeluarkan uang untuk menjalankan dan memelihara pusat data
+AWS Cloud menghilangkan kebutuhan bisnis untuk berinvestasi di pusat data fisik. Ini berarti pelanggan tidak diharuskan menghabiskan waktu dan uang untuk utilitas dan pemeliharaan berkelanjutan. Dengan AWS yang mengurus infrastruktur fisik cloud, sumber daya pelanggan dapat dialokasikan kembali ke inisiatif yang lebih strategis.
+
+Merambah dunia global dalam waktu singkat
+Bisnis tidak perlu menyiapkan infrastruktur mereka sendiri untuk berkembang secara internasional. AWS menyediakan infrastruktur global yang kuat yang dapat digunakan pelanggan untuk men-deploy aplikasi dan layanan di berbagai area dalam hitungan menit.
+
+Infrastruktur Global AWS
+
+Regional AWS
+Regional AWS adalah lokasi fisik di seluruh dunia yang berisi grup pusat data. Grup pusat data ini disebut Availability Zone. Setiap Region AWS terdiri dari minimal tiga Availability Zone yang terpisah secara fisik dalam suatu area geografis.
+
+Availability Zone
+Availability Zone terdiri dari satu atau beberapa pusat data dengan daya, jaringan, dan konektivitas redundan. Region dan Availability Zone dirancang untuk menyediakan akses layanan dengan latensi rendah dan toleransi kesalahan bagi pengguna dalam area tertentu.
+

@@ -1,0 +1,276 @@
+Storange
+
+Penyimpanan blok
+
+Penyimpanan blok menyediakan volume penyimpanan tingkat blok latensi rendah yang persisten yang melekat pada instans EC2 seperti hard drive fisik. Volume penyimpanan blok dapat dienkripsi, dicadangkan melalui snapshot, dan dimodifikasi saat digunakan tanpa mengganggu instans. AWS menawarkan dua layanan penyimpanan blok utama:
+
+    Penyimpanan instans Amazon EC2Penyimpanan blok non-persisten dan berkinerja tinggi
+    yang tidak dikelola yang dilampirkan langsung ke instans EC2 untuk data sementara.
+
+    Amazon Elastic Block Store (EBS)
+    Layanan terkelola yang menyediakan volume penyimpanan blok persisten untuk instans EC2, menawarkan berbagai jenis untuk beban kerja yang berbeda
+
+Penyimpanan Objek
+    Penyimpanan objek adalah arsitektur penyimpanan data yang mengelola data sebagai objek dalam ruang alamat datar. Ini menawarkan skalabilitas tak terbatas sehingga Anda dapat menyimpan sejumlah besar data tidak terstruktur tanpa khawatir tentang kendala kapasitas. Penyimpanan objek menyediakan kemampuan metadata yang ditingkatkan untuk menyediakan manajemen data, pencarian, dan analitik yang lebih efisien di seluruh set data besar.
+
+    Berikut ini adalah layanan penyimpanan objek AWS utama:
+
+    Amazon Simple Storage Service (S3)
+    Layanan penyimpanan objek terukur terkelola penuh untuk menyimpan dan mengambil sejumlah data dari mana saja.
+
+    Penyimpanan file
+
+Layanan penyimpanan file AWS menyediakan sistem file bersama yang dapat diakses melalui jaringan, sehingga banyak pengguna dan aplikasi dapat mengakses data yang sama secara bersamaan. Mereka menawarkan skalabilitas dan fleksibilitas sehingga Anda dapat memperluas kapasitas penyimpanan seiring bertambahnya kebutuhan tanpa mengelola infrastruktur fisik. AWS menawarkan dua layanan penyimpanan file utama:
+
+    Amazon Elastic File System (EFS)
+    Sistem file NFS terkelola sepenuhnya dan dapat diskalakan untuk digunakan dengan layanan AWS Cloud dan sumber daya on-premise.
+
+    Amazon FSx Layanan
+    penyimpanan file terkelola penuh untuk sistem file populer seperti Windows, Lustre, dan NetApp ONTAP.
+
+    Layanan penyimpanan tambahan
+
+Layanan ini tidak sesuai dengan kategori yang telah kami tentukan sejauh ini, tetapi layanan ini merupakan penawaran penyimpanan AWS penting yang harus Anda ketahui.
+
+    AWS Storage Gateway
+    Layanan penyimpanan cloud hibrida terkelola penuh yang menyediakan akses on-premise ke penyimpanan cloud yang hampir tidak terbatas.
+
+    AWS Elastic Disaster Recovery
+    Layanan terkelola sepenuhnya yang menyederhanakan pemulihan server fisik, virtual, dan berbasis cloud Anda ke AWS.
+
+Penyimpanan instans Amazon EC2
+
+Penyimpanan instans Amazon EC2 bukanlah layanan penyimpanan blok AWS yang berdiri sendiri. Sebaliknya, ini mengacu pada penyimpanan tingkat blok yang secara fisik terpasang ke komputer host instans EC2. Tergantung pada jenis instans, penyimpanan instans EC2 mungkin dilampirkan sebagai penyimpanan default. Karena datanya hilang ketika instans dihentikan atau dihentikan, penyimpanan instans EC2 paling baik untuk kebutuhan penyimpanan berbasis memori sementara seperti buffer, cache, dan data awal. Hal ini tidak disarankan untuk aplikasi yang memerlukan retensi data.
+
+
+Kuncinya: tidak ada persistensi data
+
+Penyimpanan instans Amazon EC2 menyediakan penyimpanan tingkat blok sementara untuk instans Amazon EC2. Ini berarti bahwa jika Anda menghentikan atau mengakhiri instans Amazon EC2, semua data yang ditulis ke penyimpanan instans terlampir akan dihapus.
+
+Untuk mempelajari cara penyimpanan instans Amazon EC2 mengelola data saat instans EC2 dihentikan, pilih masing-masing dari tiga penanda bernomor berikut.
+
+1.Instans EC2 berjalan dengan data yang disimpan di penyimpanan instans EC2.
+2.Instans EC2 dihentikan.
+3.Setelah instans EC2 dihentikan atau diakhiri, semua data dalam penyimpanan instans EC2 untuk instans tersebut hilang.
+
+Manfaat
+
+Penyimpanan yang tersedia secara otomatis
+hemat biaya
+kinerja tinggi
+
+Amazon Elastic Block Store (EBS)
+
+Amazon EBS memberikan volume penyimpanan tingkat blok yang tetap untuk digunakan dengan instans Amazon EC2. Volume EBS bertindak seperti hard drive eksternal, menawarkan kinerja latensi yang konsisten dan rendah untuk beban kerja seperti basis data dan sistem file.
+
+Volume EBS dapat dengan mudah dicadangkan, diubah ukurannya, dan dilampirkan ke instans EC2 yang berbeda. Untuk membuat volume EBS, Anda menentukan konfigurasi untuk hal-hal seperti ukuran volume dan jenis. Setelah volume dibuat, volume tersebut dapat dilampirkan ke instans Amazon EC2. Karena volume EBS adalah untuk data yang perlu dipertahankan, penting untuk membuat backup data. Disarankan agar Anda mengambil backup tambahan volume EBS dengan membuat snapshot Amazon EBS.
+
+
+Kuncinya: persistensi data
+
+Amazon EBS menyediakan volume penyimpanan tingkat blok yang dapat Anda gunakan dengan instans Amazon EC2. Jika Anda menghentikan atau mengakhiri instans Amazon EC2, semua data pada volume EBS yang terlampir tetap tersedia.
+
+Untuk mempelajari cara Amazon EBS mengelola data saat instans EC2 dihentikan, pilih masing-masing dari tiga penanda bernomor berikut.
+
+Instans EC2 berjalan dengan data disimpan dalam volume EBS terlampi
+Instans EC2 dihentikan.
+Setelah instans EC2 dihentikan atau diakhiri, semua data yang disimpan dalam volume EBS dipertahankan.
+
+Kasus penggunaan
+Beberapa kasus penggunaan praktis Amazon EBS termasuk hosting basis data, penyimpanan backup untuk aplikasi, dan deployment lingkungan pengembangan yang cepat menggunakan snapshot volume.
+
+Manfaat:
+migrasi data
+perubahan jenis instans
+pemulihan bencana
+optimalisasi biaya
+peyetelan kinerja
+
+
+Siklus Hidup Amazon Elastic Block Store (Amazon EBS)
+
+
+Snapshot EBS
+
+Snapshot EBS adalah backup point-in-time volume EBS. Mereka dapat digunakan untuk pemulihan bencana, migrasi data, pengubahan ukuran volume, dan untuk membuat backup beban kerja produksi yang konsisten.
+Snapshot EBS dapat digunakan untuk membuat beberapa volume baru, dan volume baru yang dibuat dari snapshot adalah salinan persis dari volume asli pada saat snapshot diambil. Snapshot volume EBS disimpan secara redundan di beberapa Availability Zone menggunakan Amazon S3.  
+Bekerja dengan snapshot EBS Sesuai dengan model tanggung jawab bersama AWS, sebagai pelanggan, Anda bertanggung jawab untuk menjadwalkan dan mengelola snapshot EBS reguler sebagai bagian dari strategi backup Anda. Ini termasuk memantau biaya snapshot dan menghapus snapshot yang tidak perlu untuk menghindari biaya yang berlebihan. Anda juga perlu memastikan data sensitif dalam snapshot dienkripsi, memverifikasi integritas snapshot, dan menguji prosedur pemulihan secara teratur.
+
+manfaat:
+
+perlindungan dan pemulihan data
+fleksibilitas operasional
+hemat biaya
+
+Amazon Data Lifecycle Manager
+
+Anda dapat mengotomatiskan pembuatan, penyimpanan, dan penghapusan snapshot EBS menggunakan Amazon Data Lifecycle Manager. Amazon Data Lifecycle Manager dapat menjadwalkan snapshot selama jam di luar jam sibuk untuk meminimalkan dampak kinerja dan secara otomatis menghapus backup usang untuk mengontrol biaya penyimpanan. Ini sangat berharga untuk deployment skala besar di mana manajemen snapshot manual akan memakan waktu dan rawan kesalahan.
+
+Alur Kerja Amazon Data Lifecycle Manager
+
+Buat kebijakan snapshot EBS menggunakan konsol Amazon EC2, panggilan API, AWS Command Line Interface (AWS CLI), SDK, atau AWS CloudFormation. => Pilih volume EBS atau instans EC2 sebagai target snapshot. => Persempit data yang akan disertakan dalam snapshot dengan memilih opsi untuk mengecualikan volume root atau volume data. => Otomatiskan pembuatan, penyimpanan, dan penghapusan snapshot EBS dengan menyiapkan jadwal khusus. => Sebelum menyelesaikan kebijakan, Anda dapat menerapkan tindakan tambahan. Ini termasuk mengonfigurasi elemen snapshot seperti tag, pengarsipan snapshot, pemulihan snapshot cepat Amazon EBS, penyalinan lintas region, dan berbagi lintas akun.
+
+Amazon Simple Storage Service (Amazon S3)
+
+Amazon Simple Storage Service (S3)
+
+Amazon S3 adalah layanan penyimpanan objek terkelola penuh dan sangat tersedia untuk menyimpan dan mengambil sejumlah data sebagai objek. Ini menawarkan daya tahan 99,999999999 persen, yang berarti data Anda sangat terlindungi dari kehilangan, dan menawarkan fitur seperti pembuatan versi, manajemen siklus hidup, dan berbagai kelas penyimpanan untuk mengoptimalkan biaya.
+Amazon S3 menyimpan file sebagai objek dalam kontainer yang dikenal sebagai bucket, dan setiap objek dapat berukuran mulai dari beberapa byte hingga beberapa terabyte. Ini terintegrasi dengan mulus dengan layanan AWS lainnya dan mendukung berbagai kasus penggunaan, mulai dari backup dasar hingga danau data yang kompleks.
+
+Setiap objek Amazon S3 secara unik diidentifikasi dalam bucket dengan kuncinya, yang pada dasarnya adalah nama file-nya. Objek juga memiliki properti seperti ID versi, informasi kontrol akses, dan metadata yang ditentukan pengguna.
+Saat membuat bucket, Anda menentukan namanya dan Region tempat ia akan berada. Bucket dapat dikonfigurasi dengan berbagai pengaturan, termasuk pembuatan versi, logging, dan izin akses.
+
+manfaat:
+Penyimpanan tak terbatas
+Manajemen siklus hidup objek
+Berbagai kasus penggunaan
+
+Manajemen keamanan dan privasi
+
+Kebijakan bucket Amazon S3 adalah kebijakan berbasis sumber daya yang hanya dapat dilampirkan ke bucket S3. Kebijakan bucket S3 menentukan tindakan mana yang diizinkan atau ditolak pada bucket, selain setiap objek dalam bucket tersebut.
+Izin yang mengontrol tindakan apa yang dapat dilakukan pengguna, grup, atau role pada sumber daya S3 dikonfigurasi menggunakan kebijakan berbasis identitas. Kebijakan ini terlampir langsung ke identitas daripada ke sumber daya S3 itu sendiri. Anda dapat menggunakan kebijakan ini untuk menentukan bucket dan objek S3 mana yang dapat diakses pengguna dan tindakan apa yang dapat mereka lakukan.
+Amazon S3 menyediakan kemampuan enkripsi untuk melindungi data baik saat istirahat maupun dalam perjalanan. Fitur enkripsi ini membantu menjaga kerahasiaan data dan mematuhi berbagai standar dan peraturan keamanan. Kemampuan ini adalah sebagai berikut:
+
+    Enkripsi saat istirahat mengamankan data yang disimpan dalam bucket S3, mencegah akses tidak sah ke objek yang disimpan.
+
+    Enkripsi dalam transit melindungi data yang bepergian ke dan dari Amazon S3, menjaga komunikasi yang aman antara klien dan layanan.
+
+
+Penyimpanan Amazon S3 dan Siklus Siklus S3
+
+penyimpanan Amazon S3 dan kasus penggunaan
+
+S3 Standard
+S3 Standard dianggap sebagai penyimpanan tujuan umum untuk aplikasi cloud, situs web dinamis, distribusi konten, aplikasi seluler dan game, dan analitik data besar. Saat Anda mengunggah objek ke Amazon S3 tanpa menentukan kelas penyimpanan, objek ditambahkan ke S3 Standard secara default. 
+
+S3 Intelligent-Tiering
+Tingkat ini berguna jika data Anda memiliki pola akses yang tidak diketahui atau berubah. S3 Intelligent-Tiering menyimpan objek dalam tiga tingkatan: tingkat akses sering, tingkat akses jarang, dan tingkat akses instan arsip. Amazon S3 memantau pola akses data Anda dan secara otomatis memindahkan data Anda ke tingkat penyimpanan yang paling hemat biaya berdasarkan frekuensi akses.
+
+S3 Standard Infrequent Access (Standar-IA)
+S3 Standard-Infrequent Access (S3 Standard-IA) adalah untuk data yang tidak begitu sering diakses, tetapi memerlukan akses cepat apabila diperlukan. S3 Standard-IA menawarkan daya tahan tinggi, throughput tinggi, dan latensi rendah dari S3 Standard, dengan harga penyimpanan per GiB yang rendah dan biaya pengambilan per GIB. Tingkat penyimpanan ini ideal jika Anda ingin menyimpan backup jangka panjang, file pemulihan bencana, dan sebagainya.
+
+S3 One Zone Akses Jarang (Satu Zona-IA)
+S3 One Zone-Infrequency Access (S3 One Zone-IA) menyimpan data dalam satu Availability Zone, mengurangi biaya dibandingkan dengan S3 Standard-IA, yang menggunakan tiga zona. Kelas penyimpanan ini cocok untuk pelanggan yang mencari penyimpanan terjangkau untuk data yang jarang diakses tanpa kebutuhan ketersediaan tinggi. Ini sempurna untuk menyimpan backup sekunder atau data yang mudah diulang.
+
+S3 Express One Zone
+S3 Express One Zone menyimpan data dalam satu Availability Zone. Ini dibuat khusus untuk memberikan akses data milidetik satu digit yang konsisten untuk data Anda yang paling sering diakses dan aplikasi sensitif latensi. S3 Express One Zone memberikan kecepatan akses data hingga 10x lebih cepat dan biaya permintaan hingga 80% lebih rendah dari S3 Standard.
+
+S3 Glacier Instant Retrieval
+Gunakan S3 Glacier Instant Retrieval untuk pengarsipan data yang jarang diakses dan memerlukan pengambilan dalam hitungan milidetik. Data yang di simpan di kelas penyimpanan ini menawarkan penghematan biaya hingga 68 persen dibandingkan dengan kelas penyimpanan S3 Standard-IA, dengan latensi dan kinerja throughput yang sama.
+
+S3 Glacier Flexible Retrieval
+S3 Glacier Flexible Retrieval menawarkan penyimpanan biaya rendah untuk data arsip yang diakses 1-2 kali per tahun. Dengan S3 Glacier Flexible Retrieval, data Anda dapat diakses hanya dalam waktu 1-5 menit menggunakan pengambilan yang dipercepat. Anda juga dapat meminta pengambilan massal hingga 5–12 jam tanpa biaya tambahan. Ini adalah solusi ideal untuk backup, pemulihan bencana, kebutuhan penyimpanan data di luar lokasi, dan ketika beberapa data kadang-kadang harus diambil dalam hitungan menit.
+
+S3 Glacier Deep Archive
+S3 Glacier Deep Archive adalah kelas penyimpanan Amazon S3 dengan biaya terendah. Ini mendukung retensi jangka panjang dan pelestarian digital untuk data yang mungkin diakses sekali atau dua kali per tahun. Data yang disimpan di kelas penyimpanan S3 Glacier Deep Archive memiliki waktu pengambilan default 12 jam. Kelas ini dirancang agar pelanggan dapat mempertahankan set data selama 7 tahun atau lebih untuk memenuhi persyaratan kepatuhan hukum. Contohnya termasuk industri yang sangat diatur, seperti jasa keuangan, pelayanan kesehatan, dan sektor publik.
+
+S3 Outposts
+Amazon S3 Outposts memberikan penyimpanan objek ke lingkungan AWS Outposts on-premise Anda menggunakan API dan fitur Amazon S3, serta melayani beban kerja dengan persyaratan residensi data on-premise. Ini juga membantu menjaga kinerja optimal ketika data harus tetap berada di dekat aplikasi on-premise.
+
+Amazon Elastic File System (Amazon EFS)
+
+Amazon Elastic File System (EFS)
+
+Amazon EFS adalah layanan penyimpanan file terkelola penuh dan dapat diskalakan untuk digunakan dengan layanan cloud AWS dan sumber daya on-premise. Ini beroperasi menggunakan protokol Linux Network File System (NFS), dan secara otomatis menskalakan menjadi petabyte saat Anda menambahkan atau menghapus file tanpa mengganggu aplikasi. EFS dirancang untuk mendukung berbagai macam beban kerja dan dapat diakses oleh beberapa instans EC2 secara bersamaan
+
+Manfaat:
+Resundansi multi A-Zona
+Akses bersama
+Penyimpanan Elastis
+
+Kelas penyimpanan Amazon EFS
+Kelas penyimpanan EFS Standard dan EFS Standard-Infrequency Access (Standard-IA) menawarkan ketahanan multi-AZ dan tingkat daya tahan dan ketersediaan tertinggi. Mereka memiliki biaya yang lebih tinggi terkait dengan mereka karena ketersediaan dan daya tahan yang lebih tinggi.
+EFS One Zone dan EFS One Zone-Infrequency Access (EFS One Zone-IA) memberikan penghematan tambahan dengan menyimpan data Anda dalam satu Availability Zone. Dengan hanya menggunakan satu Availability Zone, Anda dapat mengurangi biaya penyimpanan jika dibandingkan dengan kelas penyimpanan EFS Standar.
+Kelas penyimpanan Arsip EFS dioptimalkan biaya untuk data yang diakses hanya beberapa kali setahun atau kurang dan yang tidak memerlukan latensi sub-milidetik Standar EFS. EFS Archive menawarkan harga penyimpanan hingga 50% lebih rendah dibandingkan dengan EFS Infrequency Access, memberikan pengalaman yang lebih dioptimalkan biaya untuk data dingin yang jarang diakses.
+
+Amazon FSx
+Amazon FSx membuatnya nyaman dan hemat biaya untuk meluncurkan, menjalankan, dan menskalakan sistem file yang kaya fitur dan berkinerja tinggi di cloud. Ini mendukung berbagai beban kerja dengan keandalan, keamanan, skalabilitas, dan serangkaian kemampuan. Dibandingkan dengan Amazon EFS, yang berfokus pada kompatibilitas Network File System (NFS), Amazon FSx mendukung beberapa protokol filesystem, termasuk Windows File Server, Lustre, OpenZFS, dan NetApp ONTAP.
+Amazon FSx dibangun di komputasi, jaringan, dan teknologi disk AWS terbaru untuk memberikan kinerja tinggi dan total biaya kepemilikan (TCO) yang lebih rendah. Sebagai layanan terkelola penuh, ia menangani penyediaan perangkat keras, patching, dan backup.
+
+Manfaat:
+integrasi sistem file
+infrastruktur yang terkenedala
+Penyimpanan yang dapat diskalakan
+hemat biaya
+
+Sistem file Amazon FSx
+    Amazon FSx for Windows File Server
+
+Amazon FSx untuk Windows File Server menyediakan penyimpanan bersama terkelola penuh yang dibangun di Windows Server. Ini memberikan berbagai akses data, manajemen data, dan kemampuan administratif.
+
+Kasus penggunaan mencakup hal-hal berikut:
+
+    Migrasikan server file Windows ke AWS.
+
+    Mempercepat beban kerja hibrida.
+
+    Mengurangi biaya deployment SQL Server.
+
+    Sederhanakan desktop virtual dan streaming.
+
+        Amazon FSx for NetApp ONTAP
+
+Amazon FSx for NetApp ONTAP menyediakan penyimpanan bersama terkelola penuh di AWS Cloud dengan akses data populer dan kemampuan manajemen ONTAP.
+
+Kasus penggunaan mencakup hal-hal berikut:
+
+    Migrasikan beban kerja ke AWS dengan lancar.
+
+    Membangun aplikasi modern
+
+    Modernisasi manajemen data Anda.
+
+    Merampingkan kelangsungan bisnis.
+
+        Amazon FSx for OpenZFS
+
+Amazon FSx for OpenZFS menyediakan penyimpanan file bersama terkelola penuh yang dibangun di atas sistem file OpenZFS dan dapat diakses melalui protokol NFS (v3, v4, v4.1, dan v4.2).
+
+Kasus penggunaan mencakup hal-hal berikut:
+
+    Migrasikan beban kerja ke AWS dengan lancar.
+
+    Memberikan wawasan lebih cepat untuk beban kerja analitik data.
+
+    Mempercepat manajemen konten.
+
+    Tingkatkan kecepatan dev/test.
+
+        Amazon FSx for Lustre
+
+Amazon FSx for Lustre menyediakan penyimpanan bersama terkelola penuh dengan skalabilitas dan kinerja sistem file Lustre yang populer.
+
+Kasus penggunaan mencakup hal-hal berikut:
+
+    Mempercepat machine learning (ML).
+
+    Aktifkan komputasi kinerja tinggi (HPC).
+
+    Buka kunci analitik big data.
+
+    Tingkatkan kelincahan beban kerja media.
+
+Gateway AWS Storage
+Storage Gateway adalah layanan penyimpanan cloud hibrida yang memungkinkan untuk mengintegrasikan lingkungan on-premise dengan penyimpanan AWS Cloud dengan mulus. Anda dapat menggunakannya untuk memperluas penyimpanan lokal Anda ke cloud sambil mempertahankan akses latensi rendah ke data yang sering digunakan.
+
+Manfaat:
+integrasi yang mulus 
+peningkatan manajemen data
+caching lokal optimalisasi biaya
+
+Jenis Gateway
+File Gateway Amazon S3
+
+Amazon S3 File Gateway menjembatani lingkungan lokal Anda dengan Amazon S3. Ini menyediakan aplikasi on-premise dengan akses ke penyimpanan cloud yang hampir tidak terbatas melalui protokol file yang sudah dikenal. S3 File Gateway memungkinkan untuk menyimpan dan mengambil objek cloud
+
+Volume Gateway
+
+Dengan Volume Gateway, Anda membuat volume penyimpanan virtual sambil mempertahankan akses lokal ke data Anda. Ini pada dasarnya berfungsi sebagai jembatan antara infrastruktur on-premise Anda dan penyimpanan AWS Cloud dengan menyajikan data cloud Anda sebagai volume iSCSI yang dapat dipasang oleh aplikasi Anda yang ada.
+
+Gateway Tape
+
+Gateway Tape memungkinkan untuk mengganti infrastruktur tape fisik dengan kemampuan tape virtual sambil memanfaatkan daya tahan dan skalabilitas penyimpanan AWS Cloud. Gateway Tape menyediakan antarmuka yang bekerja dengan perangkat lunak backup tape yang ada, membuat transisi dari kaset fisik ke penyimpanan cloud menjadi mulus.
+
+
+
+

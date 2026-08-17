@@ -1,0 +1,92 @@
+    AWS CloudTrail
+
+CloudTrail melacak aktivitas pengguna dan penggunaan API di AWS Cloud, di tempat, dan bahkan dengan penyedia cloud lainnya. CloudTrail menyediakan riwayat panggilan API yang terperinci, sehingga Anda dapat melacak perubahan dan mengidentifikasi siapa yang membuatnya dan kapan. Ini membantu Anda memahami tindakan apa yang diambil pada sumber daya AWS Anda.
+
+Manfaat: CloudTrail menyediakan audit, monitoring keamanan, dan pemecahan masalah operasional. Ini juga membantu Anda membuktikan kepatuhan dan meningkatkan postur keamanan Anda.
+
+Kasus penggunaan: Dapat digunakan untuk kepatuhan dan audit, mengidentifikasi insiden keamanan, memecahkan masalah operasional.
+
+
+Manfaat kepatuhan dengan AWS
+
+Kepatuhan mengacu pada sumber daya cloud dan data Anda yang mematuhi peraturan yang relevan, standar industri, dan kebijakan internal terkait keamanan dan perlindungan data. AWS membantu Anda memenuhi tujuan dan persyaratan kepatuhan dengan cara berikut:
+
+    Mewarisi kontrol keamanan terbaru yang digunakan AWS pada infrastrukturnya sendiri
+
+    Validasi pihak ketiga untuk ribuan persyaratan global
+
+    Merampingkan dan mengotomatiskan kepatuhan
+
+    Laporan kepatuhan sesuai permintaan
+
+
+
+        AWS Artifact
+
+AWS Artifact adalah layanan yang menyediakan akses sesuai permintaan tanpa biaya ke laporan keamanan dan kepatuhan AWS serta perjanjian daring tertentu.
+
+Manfaat: AWS Artifact membantu Anda mengelola dalam skala besar, menghemat waktu dengan akses sesuai permintaan ke laporan kepatuhan, dan men-deploy dengan lebih percaya diri.
+
+
+Mengaudit Sumber Daya AWS untuk Kepatuhan
+
+
+    AWS Config
+
+AWS Config adalah layanan yang dapat Anda gunakan untuk menilai, mengaudit, dan mengevaluasi konfigurasi sumber daya AWS Anda.
+
+Manfaat: AWS Config membantu mengevaluasi konfigurasi terhadap status yang diinginkan, mengelola perubahan konfigurasi sumber daya, dan menyederhanakan pemecahan masalah dan perbaikan.
+
+
+    AWS Audit Manager
+
+Audit Manager adalah layanan yang terus mengaudit penggunaan AWS Anda untuk menyederhanakan penilaian risiko dan kepatuhan. Ini membantu mengumpulkan bukti dan mengelola data audit.
+
+Manfaat: Audit Manager menghemat waktu dengan pengumpulan bukti otomatis, menyederhanakan kolaborasi antar tim, dan membantu memastikan integritas audit dengan izin baca saja.
+
+Kasus penggunaan: Dapat digunakan untuk mengotomatiskan pengumpulan bukti, melakukan audit berkelanjutan untuk menilai kepatuhan, dan men-deploy penilaian risiko internal.
+
+    AWS Organizations
+
+Organisasi membantu Anda mengelola dan mengatur lingkungan secara terpusat saat Anda mengembangkan dan meningkatkan skala sumber daya AWS Anda. Ini membantu Anda mengelola kebijakan untuk grup akun dan mengotomatiskan pembuatan akun
+
+
+    AWS Control Tower
+
+AWS Control Tower adalah layanan yang dapat Anda gunakan untuk menegakkan dan mengelola aturan tata kelola untuk keamanan, operasi, dan kepatuhan dalam skala besar di seluruh organisasi dan akun Anda di AWS Cloud.
+
+Manfaat: AWS Control Tower dapat membantu Anda menghemat waktu sambil menyediakan tata kelola. Ini menggunakan kontrol yang telah dikonfigurasikan sebelumnya, yang dapat membantu Anda dengan cepat menyiapkan lingkungan multi-akun, otomatisasi dengan tata kelola bawaan, dan integrasi perangkat lunak pihak ketiga dalam skala besar.
+
+    AWS Service Catalog
+
+Dengan Katalog Layanan, Anda dapat membuat, berbagi, dan mengatur dari katalog sumber daya AWS yang dikurasi. Anda dapat men-deploy sumber daya jaringan dasar dan alat keamanan untuk akun AWS baru sehingga Anda dapat mengaturnya secara konsisten.
+
+Manfaat: Katalog Layanan menghemat waktu dengan mempercepat pencarian dan men-deploy sumber daya cloud swalayan yang disetujui. Ini juga membantu Anda tetap gesit sambil meningkatkan tata kelola atas sumber daya di beberapa akun.
+
+    AWS License Manager
+
+License Manager adalah layanan yang membantu Anda mengelola lisensi perangkat lunak dan menyempurnakan biaya lisensi Anda.
+
+Manfaat: License Manager membantu dalam visibilitas dan kontrol, pelacakan dan pengelolaan lisensi, serta mengurangi risiko ketidakpatuhan terhadap lisensi.
+
+    Dasbor AWS Health
+
+Dengan Dasbor AWS Health, Anda dapat melihat informasi kesehatan spesifik akun dan mendapatkan pembaruan peristiwa AWS Health. Anda juga dapat menggunakan AWS Health secara terprogram menggunakan AWS Health API, yang tersedia dengan AWS Premium Support.
+
+Manfaat: Dasbor AWS Health menyediakan informasi berharga sebagai sumber data untuk peristiwa dan perubahan. Ini memberi Anda panduan yang tepat waktu dan dapat ditindaklanjuti untuk mengatasi masalah. Ini juga membantu mengelola kesehatan layanan dan terintegrasi dan otomatis untuk digunakan dalam skala besar.
+
+
+Mengevaluasi lingkungan AWS Anda secara terus menerus
+
+    Trusted Advisor
+
+Mengoptimalkan deployment cloud skala besar sangat penting untuk dilakukan, dan ini bukan hal satu kali. Anda harus mencari cara untuk mengoptimalkan biaya, kinerja, keamanan, dan ketahanan. Dengan AWS Trusted Advisor, Anda dapat terus mengevaluasi lingkungan AWS Anda dengan menggunakan pemeriksaan praktik terbaik di beberapa kategori. Semua paket Dukungan AWS menyertakan akses ke lusinan pemeriksaan Trusted Advisor. Dengan Dukungan Bisnis dan paket lanjutan lainnya, Anda dapat memperoleh manfaat dari ratusan cek.
+
+
+    IAM Access Analyzer
+
+IAM Access Analyzer menyediakan kemampuan untuk menetapkan, memverifikasi, dan menyempurnakan izin dengan menganalisis akses eksternal dan memvalidasi bahwa kebijakan Anda sesuai dengan standar keamanan perusahaan Anda.
+
+Manfaat: IAM Access Analyzer memberikan manfaat seperti menyempurnakan izin, memvalidasi kebijakan IAM, membantu Anda memenuhi sasaran hak istimewa paling sedikit, dan mengotomatiskan tinjauan kebijakan IAM.
+
+

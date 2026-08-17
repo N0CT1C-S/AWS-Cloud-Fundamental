@@ -1,0 +1,113 @@
+AI and ML
+
+AI
+
+Kecerdasan Buatan adalah bidang luas yang berfokus pada pengembangan sistem komputer cerdas yang mampu melakukan tugas-tugas seperti manusia. 
+
+ML
+
+Machine learning adalah jenis AI untuk melatih mesin untuk melakukan tugas-tugas kompleks tanpa instruksi eksplisit. Pelatihan machine learning menemukan pola yang tersembunyi dalam sejumlah besar data historis untuk menghasilkan model ML. Model ML ini kemudian dapat diterapkan pada data baru untuk membuat prediksi atau keputusan berdasarkan pola yang dipelajarinya.
+
+
+Solusi AI Generatif AWS
+
+Amazon SageMaker JumpStart
+
+SageMaker JumpStart adalah hub machine learning dalam SageMaker AI yang mempercepat proses pembuatan, pelatihan, dan men-deploy model ML. SageMaker JumpStart menawarkan perpustakaan solusi ML yang dibuat sebelumnya di berbagai domain seperti visi komputer, NLP, dan data tabular. Model pra-terlatih ini dapat disesuaikan agar sesuai dengan kebutuhan spesifik Anda dan di-deploy hanya dengan beberapa klik.
+
+1.Deployment model ML yang cepat
+2.Solusi khusus yang disesuaikan
+3.Eksperimen dan prototipe ML
+
+Amazon Bedrock
+
+Amazon Bedrock adalah layanan yang dikelola sepenuhnya yang dirancang khusus untuk bekerja dengan model fondasi besar dan membangun aplikasi AI generatif. Ini menyediakan akses ke FM dari Amazon dan perusahaan rintisan AI terkemuka, seperti Claude dan Stable Diffusion, semuanya melalui satu API terpadu. Dengan Amazon Bedrock, Anda dapat dengan cepat bereksperimen dengan FM, menyempurnakannya dengan data Anda sendiri, dan mengintegrasikannya dengan mulus ke dalam aplikasi AWS Anda.
+
+Kasus penggunaan umum untuk Amazon Bedrock
+
+1.AI generatif tingkat perusahaan
+2.Pembuatan konten multimodal
+3.AI percakapan tingkat lanjut
+
+Produk Amazon Q
+
+Amazon Q adalah asisten AI generatif yang dapat membantu perusahaan merampingkan proses, mengambil keputusan lebih cepat, dan meningkatkan produktivitas karyawan. Ini dapat membantu setiap karyawan mendapatkan wawasan tentang data mereka dan mempercepat tugas mereka.
+Amazon Q terdiri dari dua produk berikut
+
+1.Amazon Q Business
+2.Amazon Q Developer
+
+
+Pipeline data untuk proses ETL
+
+Baik AI/ML maupun analitik data tradisional membutuhkan data yang bersih dan dapat diakses dalam format yang dapat digunakan oleh alat analitik dan algoritma AI. Proses ETL digunakan untuk tujuan ini. Dengan ETL, Anda melakukan langkah-langkah berikut:
+
+    Ekstrak data dari berbagai sumber dan simpan.
+
+    Transformasi menjadi format yang konsisten dan dapat digunakan untuk digunakan alat hilir.
+
+    Muat ke dalam sistem tujuan, seperti gudang data atau platform analitik.
+
+Pipeline data adalah jalur perakitan otomatis yang digunakan untuk membuat proses ETL efisien dan dapat diulang. AWS memiliki rangkaian layanan terintegrasi sehingga Anda dapat membangun pipeline Anda sendiri.
+
+Analitik data
+
+Analitik data adalah ketika analis mengubah data historis mentah untuk mengungkap wawasan dan tren yang berharga. 
+
+Pipeline Data di AWS
+
+Layanan ingestion data
+
+Ingestion data melibatkan pemindahan data dari sistem sumber ke solusi penyimpanan pilihan Anda. Gunakan ingestion real-time saat data dibutuhkan segera. Gunakan ingestion batch ketika beberapa latensi dapat ditoleransi.
+
+    Amazon Kinesis Data Streams
+
+Anda dapat menggunakan Kinesis Data Streams untuk ingestion terabyte data secara real-time dari aplikasi, aliran, dan sensor. Layanan nirserver ini bahkan menyediakan penyediaan dan penskalaan otomatis dalam mode sesuai permintaan.
+
+    Amazon Data Firehose
+
+Firehose adalah opsi untuk ingestion data hampir real-time. Layanan yang dikelola sepenuhnya ini menyediakan penyediaan dan penskalaan otomatis. Ini juga mengirimkan data dalam hitungan detik ke danau data, gudang, dan layanan analitik.
+
+Layanan penyimpanan data
+
+1.Amazon S3
+2.Amazon Redshift
+
+Layanan katalogisasi data
+    Katalog Data AWS Glue
+
+AWS Glue Data Catalog menyediakan repositori metadata terpusat, dapat diskalakan, dan dikelola yang meningkatkan penemuan data. Ini meningkatkan efisiensi saluran data secara keseluruhan dengan mengirimkan metadata ke berbagai penyimpanan data dan layanan analitik.
+
+
+Layanan pengolahan data
+
+    AWS Glue
+
+AWS Glue adalah layanan ETL terkelola penuh yang membuat persiapan data lebih sederhana, lebih cepat, dan hemat biaya. Pekerjaan AWS Glue ETL dapat menggunakan Katalog Data AWS Glue untuk mengakses metadata tentang sumber data, yang dapat membantu menginformasikan transformasi yang ditentukan dalam skrip ETL.
+
+    Amazon EMR
+
+Amazon EMR sangat ideal untuk pemrosesan data skala besar dan organisasi dengan keahlian big data yang ada. Secara otomatis menangani penyediaan infrastruktur, manajemen klaster, dan penskalaan. Amazon EMR mendukung kerangka kerja big data populer seperti Apache Spark, Apache Hadoop, dan Apache Hive.
+
+Layanan analisis dan visualisasi data
+
+
+    Amazon Athena
+
+Dengan Athena, Anda dapat menjalankan kueri SQL untuk menganalisis data dalam sumber data relasional, nonrelasional, objek, dan kustom. Layanan nirserver terkelola penuh ini dapat mengakses data yang di-hosting di Amazon S3, di tempat, atau bahkan di lingkungan multi-cloud. Ini menawarkan solusi hemat biaya untuk analitik data karena Anda hanya membayar untuk kueri yang Anda jalankan.
+
+    Amazon Redshift
+
+Amazon Redshift adalah solusi gudang data yang terkelola penuh. Penyimpanan kolumnar dan arsitektur pemrosesan paralel besar-besaran membuatnya ideal untuk menganalisis set data besar. Anda dapat menggunakannya untuk melakukan kueri SQL kompleks pada set data besar untuk beban kerja analitis yang sering dan berkinerja tinggi.
+
+    Amazon QuickSight
+
+Dengan QuickSight, pengguna teknis dan non-teknis dapat dengan cepat membuat dasbor dan laporan interaktif modern dari berbagai sumber data tanpa mengelola infrastruktur. Amazon Q di QuickSight menyediakan kueri bahasa alami sehingga analis bisnis dan pengguna dapat membangun, menemukan, dan berbagi wawasan yang berarti dalam hitungan detik.
+
+    Amazon OpenSearch Service
+
+Dengan Layanan OpenSearch, Anda dapat mencari konten yang relevan melalui pencocokan kata kunci yang tepat atau kueri bahasa alami. Dasbor terpadu menyediakan visualisasi data real-time saat Anda menganalisis dan memantau log, pelacakan, dan metrik untuk berbagai aplikasi.
+
+
+
+

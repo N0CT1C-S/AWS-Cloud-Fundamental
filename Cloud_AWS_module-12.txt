@@ -1,0 +1,40 @@
+    AWS CAF
+
+AWS CAF adalah kerangka kerja yang menghadirkan pengalaman dan praktik terbaik AWS kepada perusahaan yang bersiap bermigrasi ke AWS Cloud. Kerangka kerja ini menyediakan alat untuk membantu mempercepat perjalanan migrasi, mengatur sumber daya, dan menyelaraskan manajemen selama transisi
+
+Manfaat: AWS CAF memberikan manfaat bagi migrasi untuk mengurangi risiko bisnis dan meningkatkan keberlanjutan serta transparansi perusahaan. Perusahaan dapat meningkatkan pendapatan dengan menciptakan produk dan layanan baru dalam transformasi cloud mereka. Mereka juga dapat mengurangi biaya operasional, meningkatkan produktivitas, dan meningkatkan pengalaman pelanggan di lingkungan cloud baru mereka.
+
+Enam perspektif AWS CAF
+
+1.Bisnis
+2.Orang 
+3.Tata kelola
+4.platform
+5.keamanan
+6.operasi
+
+    Evaluator Migrasi
+
+Evaluator Migrasi adalah layanan penilaian migrasi yang membantu Anda membuat kasus bisnis untuk perencanaan dan migrasi AWS Cloud. Hal ini dilakukan dengan pendekatan berbasis data, menganalisis status Anda saat ini, status target, dan mengembangkan rencana kesiapan migrasi dengan proyeksi biaya cloud.
+
+
+    Layanan Penemuan Aplikasi
+
+Layanan Penemuan Aplikasi menemukan inventaris dan koneksi server on-premise. Ini mengumpulkan konfigurasi, kinerja, dan detail koneksi untuk server dan basis data guna membuat rencana migrasi terperinci.
+
+    Hub Migrasi
+
+Migration Hub adalah pusat terpusat yang membantu Anda dalam penemuan, penilaian, perencanaan, dan pelaksanaan migrasi. Ini menyediakan alat, panduan, dan rekomendasi otomatis untuk berkolaborasi dengan tim Anda dan melacak migrasi Anda.
+
+    Layanan Migrasi Aplikasi
+
+Layanan Migrasi Aplikasi adalah alat untuk memindahkan dan meningkatkan aplikasi on-premise dan berbasis cloud Anda. Ini membantu pelanggan menyederhanakan, mempercepat, dan mengurangi biaya migrasi dan modernisasi aplikasi.
+
+Mentransfer data ke dan dari AWS Cloud
+
+AWS DataSync
+
+AWS Transfer Family
+
+AWS Direct Connect
+

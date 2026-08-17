@@ -1,0 +1,180 @@
+Komponen Jaringan
+
+Amazon Virtual Private Cloud (AMAZON VPC)
+Subnet
+Subnet digunakan untuk mengatur sumber daya Anda dan dapat diakses publik atau privat. Subnet privat biasanya digunakan untuk berisi sumber daya seperti basis data yang menyimpan informasi pelanggan atau transaksional. Subnet publik biasanya digunakan untuk sumber daya seperti situs web yang menghadap pelanggan.
+
+Mengatur sumber daya di AWS Cloud
+
+Bayangkan ada jutaan pelanggan yang menggunakan layanan AWS. Bayangkan juga ada jutaan sumber daya yang telah dibuat pelanggan tersebut, seperti instans Amazon EC2. Tanpa batasan di sekitar semua sumber daya ini, lalu lintas jaringan dapat mengalir di antara mereka tanpa batas. Pada bagian berikut, Anda akan belajar tentang dua komponen AWS Cloud.
+
+Amazon Virtual Private Cloud (VPC)
+
+Gateway untuk menghubungkan sumber daya Anda
+
+Menetapkan batasan seputar sumber daya AWS
+
+
+Saat mengatur sumber daya Anda di AWS Cloud, Anda harus dapat mengelompokkan fungsi-fungsi tertentu bersama-sama dan mengisolasinya dari publik, atau membuatnya tersedia untuk umum. Anda telah diperkenalkan dengan apa yang dilakukan Amazon VPC. Selanjutnya, Anda akan meninjau manfaatnya.
+Amazon VPC
+
+Dengan Amazon VPC, Anda dapat menyediakan bagian terisolasi dari AWS Cloud. Dalam bagian terisolasi ini, Anda dapat meluncurkan sumber daya dalam jaringan virtual yang Anda tetapkan. Ini memberikan tiga manfaat utama. Ini membantu meningkatkan keamanan karena Anda dapat mengamankan dan memantau koneksi, menyaring lalu lintas, dan membatasi akses instans. Amazon VPC memberi Anda kontrol penuh atas penempatan sumber daya, konektivitas, dan keamanan. Kenyamanan menggunakan Amazon VPC berarti Anda akan menghabiskan lebih sedikit waktu untuk menyiapkan, mengelola, dan memvalidasi jaringan virtual Anda jika dibandingkan dengan manajemen jaringan on-premise.
+Subnet
+
+Dalam Amazon VPC, Anda dapat mengatur sumber daya Anda menjadi subbagian atau subnet. Subnet adalah bagian dari Amazon VPC yang dapat berisi sumber daya, seperti instans Amazon EC2. Anda akan belajar lebih banyak tentang subnet di pelajaran berikutnya.
+Menghubungkan sumber daya Anda dengan gateway internet
+
+Agar lalu lintas publik dari internet dapat mengakses VPC, Anda melampirkan gateway internet ke VPC. Gateway internet adalah koneksi antara VPC dan internet. Anda bisa bayangkan, gateway internet seperti pintu yang digunakan oleh pelanggan untuk memasuki kedai kopi. Tanpa gateway internet, tidak ada yang dapat mengakses sumber daya dalam VPC Anda.
+
+
+Gateway privat virtual
+
+Bagaimana jika Anda memiliki VPC yang hanya mencakup sumber daya pribadi? Contoh berikut menunjukkan cara kerja gateway privat virtual. Anda dapat mengumpamakan internet sebagai jalan antara rumah Anda dan kedai kopi. Itu terbuka dan dapat diakses oleh siapa saja. Anda menginginkan cara untuk melindungi lalu lintas yang Anda kirim di internet dari publik, penyedia layanan internet, dan orang lain yang mungkin mencoba melacak atau mencegatnya. Di sinilah koneksi jaringan privat virtual (VPN) masuk.
+
+VPN menciptakan koneksi yang lebih seperti terowongan aman melalui internet. Menggunakan enkripsi, ia menyembunyikan dan melindungi semua yang Anda kirim dan terima dari mata luar. Gateway privat virtual adalah komponen di AWS Cloud yang memungkinkan Anda menghubungkan lalu lintas yang dilindungi ini untuk memasuki VPC. Dengan koneksi VPN, data Anda bergerak secara privat dan aman, tersembunyi dari orang lain menggunakan rute yang sama.
+
+Dengan gateway privat virtual, Anda dapat membuat koneksi VPN antara VPC Anda dan jaringan privat, seperti pusat data on-premise atau jaringan perusahaan internal. Gateway privat virtual mengizinkan lalu lintas masuk ke VPC hanya jika berasal dari jaringan yang disetujui.
+
+
+Beberapa komponen jaringan sebelumnya memiliki singkatan yang serupa dan sering membingungkan. Komponen ini adalah blok bangunan inti yang akan Anda gunakan di banyak solusi AWS Cloud. Untuk mempelajari perbedaan antara akronim ini, pilih masing-masing kartu flash berikut.
+Amazon Virtual Private Cloud
+Amazon VPC digunakan untuk menetapkan batasan di sekitar sumber daya AWS Anda.
+
+Gateway privat virtual
+Gateway privat virtual memungkinkan lalu lintas internet yang dilindungi masuk ke VPC.
+
+Jaringan privat virtual
+VPN mengenkripsi lalu lintas internet Anda, membantu melindunginya dari siapa pun yang mungkin mencoba mencegat atau memantaunya.
+Menghubungkan ke AWS Cloud
+
+Dengan begitu banyak jenis jaringan, pusat data on-premise, dan pekerja jarak jauh, perusahaan memerlukan berbagai cara untuk terhubung ke AWS Cloud. Di bagian berikut, Anda akan mempelajari empat cara untuk terhubung ke AWS Cloud:
+
+    VPN Klien AWS
+
+    AWS Site-to-Site VPN
+
+    AWS PrivateLink
+
+    AWS Direct Connect
+
+    Menghubungkan tenaga kerja jarak jauh dengan aman ke sumber daya AWS Cloud
+
+Bayangkan sebuah perusahaan dengan akuisisi baru-baru ini yang perlu menghubungkan tenaga kerja jarak jauh baru mereka dengan aman ke sumber daya AWS Cloud mereka. Bahkan perusahaan terbesar dengan pekerja jarak jauh di seluruh dunia dapat dengan cepat meningkatkan skala dan terhubung ke AWS Cloud. Di situlah AWS Client VPN dapat membantu.
+
+    VPN Klien AWS
+
+AWS Client VPN adalah layanan jaringan yang dapat Anda gunakan untuk menghubungkan pekerja jarak jauh dan jaringan on-premise ke cloud. Ini adalah layanan VPN elastis terkelola penuh yang secara otomatis menskalakan naik atau turun berdasarkan permintaan pengguna. Karena ini adalah solusi VPN cloud, Anda tidak perlu menginstal dan mengelola perangkat keras atau mencoba memperkirakan berapa banyak pengguna jarak jauh yang akan didukung pada satu waktu.
+
+Manfaat: VPN Klien AWS menyediakan autentikasi lanjutan, akses jarak jauh. Ini elastis dan dikelola sepenuhnya.
+
+Kasus penggunaan: Ini dapat digunakan untuk skala akses pekerja jarak jauh dengan cepat.
+
+VPN Klien, layanan VPN terkelola, menyediakan akses aman ke sumber daya AWS dan jaringan on-premise dari mana saja. Ini menggunakan klien berbasis OpenVPN, dan bekerja dengan Region global dengan menggunakan jaringan global AWS.
+
+Menghubungkan situs dengan aman ke situs lain
+
+Beberapa perusahaan mungkin ingin membuat koneksi aman dan terenkripsi antara jaringan on-premise mereka seperti pusat data atau kantor cabang dan sumber daya mereka di Amazon VPC mereka. Di situlah Site-to-Site VPN dapat membantu.
+
+    AWS Site-to-Site VPN
+
+Site-to-Site VPN menciptakan koneksi aman antara pusat data atau kantor cabang Anda dan sumber daya AWS Cloud Anda.
+
+Manfaat: Site-to-Site VPN menyediakan ketersediaan tinggi, sesi aman dan privat, dan mempercepat aplikasi.
+
+Kasus penggunaan: Ini dapat digunakan untuk migrasi aplikasi dan komunikasi aman antara lokasi terpencil.
+
+Hubungkan sumber daya dengan aman, bahkan di VPC lain
+
+Perusahaan lain terkadang membutuhkan fleksibilitas untuk terhubung secara privat ke sumber daya di penyedia cloud lain seolah-olah mereka berada di VPC mereka sendiri. Mereka membutuhkan cara untuk berkomunikasi dengan sumber daya ini dan tidak ingin repot menyiapkan gateway atau site-to-site VPN. Di situlah AWS PrivateLink dapat membantu.
+
+    AWS PrivateLink
+
+AWS PrivateLink adalah teknologi yang sangat tersedia dan dapat diskalakan yang dapat Anda gunakan untuk menghubungkan VPC Anda secara privat ke layanan dan sumber daya seolah-olah mereka ada di VPC Anda. Anda tidak perlu menggunakan gateway internet, perangkat NAT, alamat IP publik, koneksi Direct Connect, atau koneksi AWS Site-to-Site VPN untuk memungkinkan komunikasi dengan layanan AWS atau sumber daya dari subnet privat Anda. Sebagai gantinya, Anda mengontrol titik akhir API tertentu, situs, layanan, dan sumber daya yang dapat dijangkau dari VPC Anda.
+
+Manfaat: AWS PrivateLink membantu Anda mengamankan lalu lintas dan terhubung dengan aturan manajemen yang disederhanakan.
+
+Kasus penggunaan: Ini digunakan untuk menghubungkan klien Anda di VPC Anda ke sumber daya, VPC lain, dan titik akhir.
+
+Koneksi privat khusus untuk peningkatan bandwidth
+
+    AWS Direct Connect
+
+Direct Connect adalah layanan yang memungkinkan Anda untuk membuat koneksi privat khusus antara jaringan Anda dan VPC di AWS Cloud.
+
+Manfaat: AWS Direct Connect mengurangi biaya jaringan dan meningkatkan jumlah bandwidth.
+
+Subnet, Grup Keamanan, dan Daftar Kontrol Akses Jaringan
+
+Subnet
+
+Bagian dari VPC untuk mengelompokkan sumber daya berdasarkan keamanan atau kebutuhan operasional
+
+Subnet adalah bagian dari VPC, tempat Anda dapat mengelompokkan sumber daya berdasarkan keamanan atau kebutuhan operasional. Subnet dapat bersifat publik atau privat.
+Subnet publik berisi sumber daya yang perlu diakses oleh publik, seperti situs web penyimpanan online.
+Subnet privat berisi sumber daya yang harus dapat diakses hanya melalui jaringan pribadi Anda, seperti basis data yang berisi informasi pribadi pelanggan dan riwayat pesanan.
+
+Dalam VPC, Anda dapat menentukan aturan untuk mengizinkan sumber daya di subnet yang berbeda untuk berkomunikasi satu sama lain. Misalnya, Anda mungkin memiliki aplikasi yang menggunakan instans Amazon EC2 di subnet publik yang berkomunikasi dengan basis data yang terletak di subnet privat.
+
+Lalu lintas jaringan di VPC
+Pergerakan paket data yang bergerak melintasi jaringan
+
+Ketika pelanggan meminta data dari aplikasi yang di-host pada AWS Cloud, permintaan ini dikirim sebagai paket. Paket adalah unit data yang dikirim melalui internet atau jaringan.
+
+Paket masuk ke VPC melalui gateway internet. Sebelum paket dapat masuk ke subnet atau keluar dari subnet, itu akan mengalami beberapa pemeriksaan untuk izin, salah satunya adalah ACL jaringan yang terkait dengan subnet paket sedang dirutekan. Izin yang ditentukan oleh ACL jaringan menunjukkan apa yang diizinkan atau ditolak. Hal ini didasarkan pada siapa yang mengirim paket dan bagaimana paket mencoba berkomunikasi dengan sumber daya di subnet.
+
+ACL jaringan
+
+Firewall virtual mengendalikan lalu lintas
+ACL jaringan adalah firewall virtual yang mengontrol lalu lintas masuk dan keluar pada tingkat subnet.
+
+Grup keamanan
+
+Mengontrol lalu lintas masuk dan keluar pada tingkat sumber daya
+
+Setelah selesai memasuki subnet, paket harus memiliki izin yang telah dievaluasi untuk sumber daya dalam subnet, seperti instans Amazon EC2. Grup keamanan adalah komponen VPC yang memeriksa izin paket untuk instans Amazon EC2. Ini adalah firewall virtual yang mengontrol lalu lintas masuk dan keluar untuk sumber daya AWS tertentu, seperti instans Amazon EC2.
+
+Secara default, grup keamanan menolak semua lalu lintas masuk dan mengizinkan semua lalu lintas keluar. Untuk contoh ini, misalkan Anda berada di gedung apartemen dengan petugas pintu yang menyapa tamu di pintu. Anda dapat menganggap tamu sebagai paket dan penjaga pintu sebagai security group. Dengan pengaturan default, grup keamanan tidak akan membiarkan siapa pun masuk dan mengizinkan semua lalu lintas keluar.
+
+
+Demo VPC Amazon
+Membangun Amazon VPC di AWS Cloud
+
+Komponen inti yang tercakup dalam demonstrasi ini
+
+Sangat membantu untuk memahami cara sumber daya dibuat menggunakan Konsol Manajemen AWS. Berikut ini adalah gambaran umum tingkat tinggi dari sumber daya dan komponen inti yang dibuat dalam demonstrasi sebelumnya.
+Buat Amazon VPC
+1.Sebelum Anda dapat membuat sumber daya di AWS Cloud, langkah pertama adalah membuat Amazon VPC Anda sendiri. Anda juga akan menentukan Region yang paling tepat untuk sumber daya Anda.
+2.Membuat subnet
+Anda akan membuat dua subnet publik dan privat di dua availability zone. Ini adalah praktik terbaik untuk mencapai ketersediaan tinggi.
+3.Buat gateway internet dan rute lalu lintas
+Tanpa gateway internet, pengguna Anda tidak dapat mengakses sumber daya Anda. Pertama, Anda membuat gateway internet. Kemudian, Anda membuat tabel rute untuk merutekan lalu lintas untuk memungkinkan lalu lintas internet masuk dan lalu lintas lokal keluar.
+
+
+Layanan jaringan edge
+
+Jaringan yang aman dan cepat untuk data aplikasi yang menghadap pengguna
+Jaringan edge adalah proses membawa penyimpanan informasi dan kemampuan komputasi lebih dekat ke perangkat yang menghasilkan informasi itu dan pengguna yang mengkonsumsinya. Komputasi edge penting karena organisasi sering membutuhkan akses latensi yang lebih rendah ke data dan konten mereka. Dengan melakukan tugas atau menyimpan data secara lokal atau lebih dekat dengan pengguna, organisasi dapat memberikan pengalaman yang lebih cepat dan lebih responsif sambil mempertahankan kontrol yang lebih baik atas infrastruktur mereka. Ada juga banyak layanan berbeda yang di-hosting di edge, seperti layanan DNS, Amazon Route 53.
+
+    Amazon Route 53
+
+Route 53 adalah DNS yang menyediakan cara yang andal dan hemat biaya untuk mengarahkan pengguna akhir ke aplikasi internet.
+
+    Amazon CloudFront
+
+CloudFront adalah layanan jaringan pengiriman konten (CDN) yang memberikan konten Anda dengan waktu muat yang lebih cepat, penghematan biaya, dan keandalan.
+
+
+    AWS Global Accelerator
+
+Global Accelerator adalah layanan yang menggunakan jaringan global AWS untuk meningkatkan ketersediaan, kinerja, dan keamanan aplikasi. Ini menggunakan perutean lalu lintas cerdas dan failover cepat jika terjadi kesalahan di salah satu lokasi aplikasi Anda.
+
+Beberapa layanan edge AWS serupa dan digunakan dalam solusi jaringan global. Untuk meninjau layanan edge AWS ini, pilih masing-masing kartu flash berikut:
+
+Amazon Route 53
+Route 53 adalah layanan DNS cloud yang sangat tersedia dan dapat diskalakan.
+
+Amazon CloudFront
+CloudFront adalah layanan CDN yang memberikan konten Anda dengan latensi rendah dan kecepatan tingg
+
+AWS Global Accelerator
+Global Accelerator adalah layanan yang menggunakan jaringan global AWS untuk meningkatkan ketersediaan, kinerja, dan keamanan aplikasi.

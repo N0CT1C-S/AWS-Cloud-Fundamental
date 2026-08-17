@@ -1,0 +1,41 @@
+1. Layanan Pengembangan
+
+Dirancang untuk membantu pengembang mengotomatiskan, memantau, dan men-deploy aplikasi.
+
+    AWS CodeBuild – Layanan CI/CD terkelola untuk mengompilasi kode, menjalankan tes, dan menghasilkan paket deploy.
+
+    AWS CodePipeline – Mengotomatiskan seluruh alur rilis perangkat lunak (build, test, deploy).
+
+    AWS X-Ray – Alat debugging dan analisis kinerja untuk memvisualisasikan perilaku aplikasi.
+
+    AWS AppSync – Layanan GraphQL terkelola untuk membuat API yang menggabungkan berbagai sumber data.
+
+    AWS Amplify – Memudahkan pengembangan dan hosting aplikasi full-stack dengan fitur siap pakai (auth, API, storage).
+
+2. Layanan Aplikasi Bisnis
+
+Mendukung operasi bisnis seperti layanan pelanggan dan komunikasi email.
+
+    Amazon Connect – Pusat kontak berbasis AI untuk mengelola pusat panggilan pelanggan secara skalabel.
+
+    Amazon SES (Simple Email Service) – Layanan email hemat biaya untuk pengiriman email transaksional dan marketing dalam volume besar.
+
+3. Layanan Komputasi Pengguna Akhir
+
+Memberikan akses jarak jauh ke desktop dan aplikasi virtual bagi karyawan.
+
+    Amazon AppStream 2.0 – Streaming aplikasi dari cloud ke perangkat apa pun tanpa instalasi lokal.
+
+    Amazon WorkSpaces – Desktop virtual berbasis cloud yang dapat diakses dengan aman dari mana saja.
+
+    WorkSpaces Secure Browser – Browser korporat terkelola untuk akses aman ke situs internal, SaaS, dan internet publik.
+
+4. Layanan IoT (Internet of Things)
+
+Mendukung koneksi, pengelolaan, dan pemrosesan data dari perangkat fisik.
+
+    AWS IoT Core – Layanan terkelola untuk menghubungkan perangkat IoT ke cloud dengan aman, mendukung berbagai protokol, enkripsi, dan autentikasi.
+
+    Contoh aplikasi IoT: kamera keamanan pintar, pemberi makan hewan pintar, sistem irigasi pintar.
+
+    

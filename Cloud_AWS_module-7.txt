@@ -1,0 +1,103 @@
+Basis Data
+
+Layanan Basis Data Relasional
+
+Basis data relasional
+
+Basis data relasional menyimpan data dengan cara yang menghubungkannya dengan potongan data lain, dan mereka menggunakan bahasa kueri terstruktur, atau SQL, untuk mengelola dan menanyakan data. Pendekatan ini menyimpan data dengan cara yang mudah dimengerti, konsisten, dan dapat diskalakan yang bekerja sangat baik untuk aplikasi yang membutuhkan manajemen data terstruktur.
+
+Amazon Relational Database Service (Amazon RDS)
+
+Amazon RDS adalah layanan basis data relasional terkelola yang menangani tugas basis data rutin seperti backup, patching, dan penyediaan perangkat keras. Amazon RDS mendukung beberapa jenis kelas instans basis data yang mengoptimalkan memori, kinerja, atau input/output (I/O).
+
+Mesin basis data yang didukung:
+
+Amazon RDS mendukung berbagai mesin basis data, termasuk Amazon Aurora, MySQL, PostgreSQL, Microsoft SQL Server, MariaDB, dan Oracle Database.
+Kasus penggunaan
+
+Beberapa contoh kasus penggunaan praktis untuk Amazon RDS adalah aplikasi web, beban kerja korporasi, dan inventaris produk untuk platform e-commerce.
+
+Manfaat:
+optimalisasi biaya
+Deployment Multi-AZ
+optimalisasi kinerja
+kontrol keamanan
+
+Amazon Aurora
+
+Aurora adalah basis data relasional terkelola yang dirancang untuk membantu mengurangi operasi I/O yang tidak perlu. Ini kompatibel dengan MySQL dan PostgreSQL, memberikan kinerja dan ketersediaan tinggi, dan secara otomatis menskalakan bersama beban kerja Anda. Aurora mereplikasi data di beberapa Availability Zone untuk meningkatkan daya tahan dan toleransi kesalahan, serta menampilkan backup otomatis, enkripsi saat diam, dan pemantauan berkelanjutan.
+
+Kasus penggunaan
+
+Beberapa contoh kasus penggunaan praktis untuk Aurora adalah aplikasi game, manajemen media dan konten, dan analitik real-time.
+
+Manfaat:
+
+Performa dann ketersediaan tinggi
+penyimpanan Otomatisasi dan manajemen cadangan
+replikasi lanjutan dan toleransi kesalahan
+
+
+Basis data NoSQL
+Basis data NoSQL kadang-kadang disebut sebagai basis data non-relasional karena strukturnya berbeda dari basis data relasional seperti Amazon RDS. Alih-alih hubungan baris dan kolom, basis data NoSQL membangun struktur untuk data yang dikandungnya menggunakan pasangan kunci-nilai sebagai gantinya. Dengan pasangan kunci-nilai, data diatur ke dalam item yang diidentifikasi oleh kunci unik.
+Setiap kunci memiliki satu atau lebih atribut terkait, atau nilai, yang mewakili berbagai karakteristik data. Anda dapat menganggap kunci sebagai entri kata dalam kamus, dan nilai sebagai definisi terkait. Tidak setiap item dalam tabel harus memiliki atribut yang sama, dan Anda dapat menambahkan atau menghapus atribut kapan saja.
+
+Amazon DynamoDB
+
+DynamoDB adalah layanan basis data NoSQL terkelola penuh yang menyediakan kinerja cepat dan dapat diprediksi untuk struktur data dokumen dan nilai kunci. Ini adalah opsi basis data yang kuat dan sangat cepat untuk kasus penggunaan yang memerlukan skema fleksibel, dan sangat ideal untuk aplikasi yang memerlukan kinerja tinggi dan penskalaan yang mulus.
+
+DynamoDB dapat secara mulus menskalakan bersama data Anda tanpa memengaruhi kinerja, yang berarti Anda hanya membayar untuk sumber daya yang Anda gunakan. Ini juga mencakup fitur keamanan bawaan untuk perlindungan yang ditingkatkan, dan secara otomatis menyebarkan data Anda di beberapa server untuk menangani beban kerja Anda.
+Kasus penggunaan
+
+Beberapa contoh kasus penggunaan praktis untuk DynamoDB adalah platform game, aplikasi layanan keuangan, dan aplikasi seluler dengan basis pengguna global.
+
+Manfaat:
+skalabilitas dengan kapasitas yang diseddiakan
+Performa tinggi yang konsisten
+ketersediaan dan daya tahan tinggi
+enkripsi data
+
+ Caching Dalam Memori
+
+Cache dalam memori adalah lapisan penyimpanan berkecepatan tinggi yang sementara menyimpan data yang sering diakses dalam memori utama komputer, atau RAM. Mengambil data dari RAM memberikan kecepatan pemrosesan dan pengambilan yang sangat cepat, seringkali ratusan atau ribuan kali lebih cepat daripada sistem penyimpanan berbasis disk tradisional.
+
+Amazon ElastiCache
+
+ElastiCache adalah layanan caching dalam memori terkelola penuh yang dibangun untuk membantu mengurangi kompleksitas pengelolaan sistem caching dalam memori. Ini berarti Anda dapat terus menggunakan alat dan konfigurasi Redis, Valkey, atau Memcached yang sama untuk menskalakan beban kerja Anda. Ini secara otomatis mendeteksi dan mengganti simpul yang gagal, yang membuatnya ideal untuk aplikasi yang membutuhkan kinerja tinggi yang konsisten.
+Kasus penggunaan
+
+Beberapa contoh kasus penggunaan praktis untuk ElastiCache adalah manajemen data sesi, peningkatan kueri basis data, dan papan peringkat game.
+Manfaat
+
+Manfaat:
+kinerja tinggi untuk instans Redis,valkey atau Memcached
+ketersediaan tinggi
+replikasi di beberapa availability zone
+enkripsi data
+
+Basis Data Tambahan
+
+Amazon DocumentDB
+
+Amazon DocumentDB (dengan kompatibilitas MongoDB) adalah layanan terkelola sepenuhnya yang dirancang untuk menangani data semistruktur, yang merupakan informasi yang tidak sesuai dengan skema relasional yang kaku. Amazon DocumentDB adalah basis data yang kompatibel dengan MongoDB, sehingga mengelola dokumen seperti JSON dengan skema dinamis.
+
+Kasus penggunaan
+
+Beberapa contoh kasus penggunaan praktis untuk Amazon DocumentDB adalah sistem manajemen konten, katalog dan manajemen inventaris, serta profil pengguna dan sistem personalisasi.
+Manfaat:
+
+kompatibilitas MongoDB
+kinerja dan skalabilitas
+peningkatan throughput baca
+
+AWS Backup
+
+AWS Backup menyederhanakan perlindungan data di berbagai sumber daya AWS dan deployment on-premise dengan menyediakan dasbor tunggal untuk memantau dan mengelola backup. Ini menghilangkan kerumitan mengelola beberapa strategi backup dengan mendukung beberapa jenis penyimpanan, termasuk volume Amazon Elastic Block Store (Amazon EBS), sistem file Amazon Elastic File System (Amazon EFS), dan berbagai basis data.
+
+Amazon Neptune
+
+Neptune adalah layanan basis data grafik terkelola penuh dan dibuat khusus yang mengelola set data yang sangat terhubung, seperti yang digunakan dalam aplikasi jejaring sosial. Ini unggul dalam memahami hubungan kompleks yang sulit diidentifikasi dalam basis data relasional tradisional seperti koneksi pengguna, jaringan teman, dan pola interaksi. Neptune dapat mempertahankan kinerja tinggi bahkan ketika kompleksitas data tumbuh, dan menawarkan ketersediaan tinggi dengan failover dan backup otomatis.
+
+Manfaat
+dibangun untuk hbungan yang kompleks
+kinerja dan skalabilitas tinggi

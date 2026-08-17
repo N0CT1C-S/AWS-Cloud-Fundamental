@@ -1,0 +1,5 @@
+Faktor pendorong biaya
+
+1.komputasi
+2.penyimpanan
+3.tranfer data

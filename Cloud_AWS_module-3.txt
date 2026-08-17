@@ -1,0 +1,71 @@
+Komputasi Nirserver
+
+Layanan yang tidak dikelola dan terkelola
+AWS menawarkan layanan terkelola dan tidak terkelola untuk menyesuaikan berbagai tingkat kontrol dan tanggung jawab. Dengan memahami model ini, Anda akan mengetahui tugas mana yang dikelola AWS dan tugas mana yang menjadi tanggung jawab Anda, membantu Anda mengamankan dan mengelola sumber daya cloud Anda secara efektif.
+
+Layanan yang tidak dikelola dan dikelola
+Dengan layanan komputasi yang tidak terkelola seperti Amazon EC2, AWS mengurus infrastruktur fisik yang mendasarinya, tetapi Anda bertanggung jawab untuk menyiapkan, mengamankan, dan memelihara sistem operasi, konfigurasi jaringan, dan aplikasi pada instans Anda. Sebaliknya, layanan terkelola mengurangi jumlah infrastruktur yang perlu Anda kelola. Meskipun AWS menangani sebagian besar overhead operasional, Anda mungkin masih perlu melakukan beberapa penyediaan atau konfigurasi tergantung pada layanannya.
+
+
+Lambda
+Lambda adalah layanan komputasi nirserver yang menjalankan kode sebagai respons terhadap peristiwa tanpa perlu menyediakan atau mengelola server. Secara otomatis mengelola infrastruktur yang mendasarinya, menskalakan sumber daya berdasarkan volume permintaan. Anda hanya dikenakan biaya untuk waktu komputasi yang digunakan, hingga ke milidetik. Lambda menangani eksekusi, penskalaan, dan alokasi sumber daya. Anda dapat mengoptimalkan kinerja dengan mengonfigurasi ukuran memori yang sesuai untuk fungsi Anda.
+
+Cara kerja Lambda
+
+unnggah kode ke lambda => atur kode untuk memicu sumber peristiwa => jalankan kdoe saat dipacu => Bayar untuk waktu komputasi yang digunakan
+
+Memecahkan tantangan deployment
+
+Kontainer dan VM
+
+Sebuah kontainer mengemas aplikasi Anda dengan semua yang dibutuhkannya untuk berjalan, sehingga berfungsi sama di komputer mana pun. Ini membantu untuk memindahkan, memperbarui, dan mengelola. Kontainer lebih cepat dan ringan daripada mesin virtual (VM) karena mereka berbagi sistem operasi komputer host. VM menggunakan hypervisor untuk menjalankan sistem operasi penuh dan terpisah, yang membuatnya kurang hemat sumber daya dan memiliki waktu "startup" yang lebih lama.
+
+Konsistensi deployment dengan kontainer
+
+Ketika lingkungan pengembang berbeda dari pementasan atau produksi, deployment dapat gagal dan menjadi sulit untuk di telusuri kesalahannya. Kontainer mengatasi hal ini dengan menjaga lingkungan aplikasi tetap konsisten di mana pun, membuat deployment lebih lancar dan membantu pemecahan masalah.
+
+Penskalaan kontainer dengan orkestrasi
+
+Seiring dengan meningkatnya skala aplikasi terkontainerisasi, pengelolaannya pun menjadi lebih rumit. Suatu pengaturan yang dimulai dengan beberapa kontainer pada satu host dapat dengan cepat berkembang menjadi ratusan atau ribuan kontainer di beberapa host. Pada skala tersebut, penanganan siklus hidup kontainer, monitoring, dan operasi umum secara manual menjadi tidak berkelanjutan. Di sinilah alat orkestrasi masuk. Mereka mengotomatiskan deployment, penskalaan, dan manajemen untuk menjaga semuanya berjalan lancar.
+
+    Amazon ECS
+
+Amazon Elastic Container Service (Amazon ECS) adalah layanan orkestrasi kontainer yang dapat diskalakan untuk menjalankan dan mengelola kontainer di AWS, seperti kontainer Docker. Docker adalah platform perangkat lunak untuk membangun, menguji, dan men-deploy aplikasi dengan cepat.
+    Amazon ECS dengan Amazon EC2 ideal untuk bisnis kecil hingga menengah yang membutuhkan kontrol penuh atas infrastruktur. Cocok untuk aplikasi khusus yang memerlukan konfigurasi perangkat keras atau jaringan tertentu, dengan fleksibilitas Amazon EC2 dan kesederhanaan Amazon ECS.
+    Amazon ECS dengan AWS Fargate sangat cocok untuk perusahaan rintisan atau tim kecil yang membangun aplikasi web dengan lalu lintas bervariasi. Ini adalah opsi nirserver—tidak memerlukan manajemen server—sehingga tim dapat berfokus pada pengembangan sementara Amazon ECS menangani penskalaan dan orkestrasi.
+
+    Amazon EKS
+
+Amazon Elastic Kubernetes Service (Amazon EKS) adalah layanan yang terkelola sepenuhnya untuk menjalankan Kubernetes di AWS. Ini menyederhanakan men-deploy, pengelolaan, dan penskalaan aplikasi terkontainerisasi menggunakan Kubernetes sumber terbuka, dengan dukungan dan pembaruan berkelanjutan dari komunitas yang lebih luas.
+    Amazon EKS dengan Amazon EC2: Ini terbaik untuk korporasi yang membutuhkan kontrol penuh atas infrastruktur. Menawarkan kustomisasi mendalam pada instans EC2 bersama skalabilitas Kubernetes—ideal untuk beban kerja kompleks dan berskala besar.
+    Amazon EKS dengan AWS Fargate: Ini bagus untuk tim yang menginginkan fleksibilitas Kubernetes tanpa mengelola server. Menggabungkan kekuatan Kubernetes dengan kesederhanaan nirserver, membantu menskalakan aplikasi dengan cepat di berbagai kasus penggunaan.
+
+    Amazon ECR
+
+Amazon Elastic Container Registry (Amazon ECR) adalah tempat Anda dapat menyimpan, mengelola, dan men-deploy citra kontainer. Ini mendukung gambar kontainer yang mengikuti standar Open Container Initiative (OCI). Anda dapat mendorong, menarik, dan mengelola gambar di repositori Amazon ECR Anda menggunakan perkakas kontainer standar dan antarmuka baris perintah (CLI).
+
+    argate
+
+AWS Fargate adalah mesin komputasi nirserver untuk kontainer. Mesin ini bekerja dengan Amazon ECS dan Amazon EKS. Fargate adalah platform host kontainer, tidak seperti Amazon ECS dan Amazon EKS, yang keduanya merupakan layanan orkestrasi kontainer.
+
+Saat menggunakan Fargate, Anda tidak perlu menyediakan atau mengelola server. Fargate mengelola infrastruktur server Anda untuk Anda. Anda dapat lebih berfokus pada inovasi dan pengembangan aplikasi, dan Anda hanya perlu membayar untuk sumber daya yang diperlukan untuk menjalankan kontainer.
+
+    Elastic Beanstalk
+
+Elastic Beanstalk adalah layanan terkelola sepenuhnya yang menyederhanakan deployment, pengelolaan, dan penskalaan aplikasi web. Pengembang dapat mengunggah kode mereka, dan Elastic Beanstalk secara otomatis menangani penyediaan infrastruktur, penskalaan, load balancing, dan monitoring kesehatan aplikasi. Mendukung berbagai bahasa pemrograman dan kerangka kerja, seperti Java, .NET, Python, Node.js, Docker, dan banyak lagi. Ini memberikan kontrol penuh atas sumber daya AWS yang mendasarinya sambil mengotomatiskan banyak tugas operasional.
+Cocok untuk: Men-deploy dan mengelola aplikasi web, API RESTful, layanan backend seluler, dan arsitektur layanan mikro, dengan penskalaan otomatis dan manajemen infrastruktur yang disederhanakan
+
+    AWS Batch
+
+AWS Batch adalah layanan terkelola sepenuhnya yang dapat Anda gunakan untuk menjalankan beban kerja komputasi batch di AWS. Secara otomatis menjadwalkan, mengelola, dan menskalakan sumber daya komputasi untuk pekerjaan batch, mengoptimalkan alokasi sumber daya berdasarkan persyaratan pekerjaan.
+Cocok untuk: Memproses beban kerja paralel berskala besar di bidang seperti komputasi ilmiah, analisis risiko keuangan, transcoding media, pemrosesan data besar, pelatihan machine learning, dan penelitian genomik.
+
+    Lightsail
+
+Amazon Lightsail adalah layanan cloud yang menawarkan server privat virtual (VPS), penyimpanan, basis data, dan jaringan dengan harga bulanan yang dapat diprediksi. Ideal untuk bisnis kecil, beban kerja dasar, dan pengembang yang mencari pengalaman AWS yang mudah tanpa kerumitan Konsol Manajemen AWS yang lengkap.
+Cocok untuk: Aplikasi web dasar, situs web dengan lalu lintas rendah, lingkungan pengembangan dan pengujian, situs web bisnis kecil, blog, dan layanan cloud pembelajaran
+    Outposts
+
+AWS Outposts adalah solusi cloud hibrid yang terkelola sepenuhnya yang memperluas infrastruktur dan layanan AWS ke pusat data on-premise. Menyediakan pengalaman yang konsisten antara di lokasi dan AWS Cloud, menawarkan komponen komputasi, penyimpanan, dan jaringan.
+Cocok untuk: Aplikasi latensi rendah, pemrosesan data di lokasi terpencil, migrasi dan modernisasi aplikasi legacy, dan memenuhi persyaratan kepatuhan peraturan atau residensi data
+

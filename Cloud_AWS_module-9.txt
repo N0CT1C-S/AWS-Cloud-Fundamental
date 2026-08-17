@@ -1,0 +1,50 @@
+Layanan manajemen akses tambahan
+
+1.Manajemen identitas gabungan adalah sistem yang memungkinkan pengguna mengakses beberapa aplikasi, layanan, atau domain menggunakan satu set kredensial.
+2.Secrets adalah informasi rahasia atau privat yang dimaksudkan untuk diketahui hanya oleh individu atau kelompok tertentu. Contohnya termasuk kata sandi, kredensial basis data, dan kunci API.
+3.Node adalah titik koneksi dalam jaringan, sistem, atau struktur.
+
+Perlindungan AWS melalui infrastruktur
+
+Grup keamanan
+Grup keamanan hanya mengizinkan lalu lintas permintaan yang tepat. Mereka beroperasi di tingkat jaringan AWS sehingga mereka dapat menghindari serangan besar-besaran di aeluruh kapasitas regional AWS
+
+Elastic Load Balancing (ELB)
+ELB menangani lalu lintas terlebih dahulu sebelum menyerahkannya, sehingga server frontend Anda tidak kewalahan. Seperti grup keamanan, ini berjalan di tingkat Region.
+Regional AWS
+Kapasitas Region yang sangat besar membuat mereka sangat sulit untuk kewalahan. Ini akan sangat mahal untuk dicapai.
+
+
+PERLINDUNGAN AWS
+    AWS Shield
+
+AWS Shield Standard dirancang untuk secara otomatis melindungi pelanggan AWS dari jenis serangan DDoS yang paling umum dan sering terjadi tanpa biaya. Ini menggunakan berbagai teknik analisis untuk mendeteksi dan mengurangi lalu lintas jaringan berbahaya yang masuk secara real time.
+
+AWS Shield Advanced adalah layanan berbayar yang menyediakan diagnosis serangan terperinci serta kemampuan untuk mendeteksi dan menanggulangi serangan DDoS yang canggih. Ini juga terintegrasi dengan layanan lain, seperti Amazon CloudFront, Amazon Route 53, dan ELB.
+
+Selain itu, Anda dapat mengintegrasikan AWS Shield dengan AWS WAF dengan menulis aturan kustom demi menanggulangi serangan DDoS kompleks.
+
+     AWS WAF
+
+AWS WAF adalah firewall aplikasi web yang memantau permintaan jaringan yang masuk ke aplikasi web Anda. Ketika permintaan masuk ke AWS WAF, itu memeriksa alamat IP terhadap daftar kontrol akses web (ACL web). Jika permintaan berasal dari alamat IP yang diblokir di ACL web, AWS WAF menolak akses. Permintaan yang sah diizinkan akses.
+
+
+Pencegahan dan deteksi 
+    Amazon Inspector
+
+Amazon Inspector membantu meningkatkan keamanan dan kepatuhan aplikasi dengan menjalankan penilaian keamanan otomatis untuk instans, kontainer, dan fungsi Lambda Amazon EC2. Ini memeriksa aplikasi untuk kerentanan keamanan dan penyimpangan dari praktik terbaik keamanan, seperti akses terbuka ke instans EC2 dan instalasi versi perangkat lunak yang rentan.
+
+    Amazon GuardDuty
+
+Amazon GuardDuty menyediakan deteksi ancaman cerdas di seluruh infrastruktur dan sumber daya Anda. GuardDuty mengidentifikasi ancaman dengan terus memantau aliran metadata akun Anda dan aktivitas jaringan di lingkungan Anda. Ini menggunakan alamat IP berbahaya yang diketahui, deteksi anomali, dan machine learning untuk mengidentifikasi ancaman dengan lebih akurat.
+
+    Amazon Detective
+
+Setelah ancaman terdeteksi, Anda dapat menggunakan Amazon Detective untuk menyelidiki lebih lanjut akar penyebabnya. Detective membantu Anda menganalisis ancaman dengan visualisasi interaktif yang terdapat dalam tampilan Konsol Manajemen AWS terpadu. Visualisasi ini mencakup interaksi sumber daya dan pengguna melalui garis waktu yang dapat dikonfigurasi dengan langkah-langkah yang direkomendasikan untuk remediasi.
+
+    AWS Security Hub
+
+Security Hub menyatukan beberapa layanan keamanan ke dalam satu tempat dan format. Dengan layanan ini, Anda dapat dengan cepat melihat status keamanan dan kepatuhan Anda dalam satu tampilan komprehensif. Security Hub secara otomatis mengumpulkan temuan keamanan dari AWS dan layanan partner dan mengaturnya menjadi pengelompokan yang dapat ditindaklanjuti dan bermakna yang disebut wawasan. Hal ini dapat mempercepat waktu hingga resolusi (TTR) dengan remediasi otomatis.
+
+
+
